@@ -1,0 +1,237 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Sharek Me\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-28 20:43+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.7.1; wp-6.7.1\n"
+"X-Domain: sharek-me"
+
+#: admin/class-admin.php:117
+msgid "Advance Settings"
+msgstr ""
+
+#: admin/partials/admin-display.php:35
+msgid "Advanced Settings"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:37
+msgid "After Content"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:81
+msgid "Bounce Animation"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:70
+msgid "Buttons Animation"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:46
+msgid "Buttons Color"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:62
+msgid "Buttons Custom Color"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:12
+msgid "Buttons Design"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:29
+msgid "Buttons Placement"
+msgstr ""
+
+#: admin/class-admin.php:155
+msgid "control your share icons you want to show"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:55
+#: admin/partials/settings/style/style-settings.php:94
+msgid "Custom Color"
+msgstr ""
+
+#: admin/partials/settings/advanced/advanced-settings.php:11
+msgid "Custom CSS"
+msgstr ""
+
+#: admin/class-admin.php:158
+msgid "customize your share icons using these style settings"
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"Easy social media sharing for WordPress, with customizable buttons for "
+"platforms like Facebook, Twitter, and LinkedIn and more."
+msgstr ""
+
+#: admin/partials/settings/general/general-settings.php:36
+msgid "Enable in Post Types"
+msgstr ""
+
+#: admin/partials/settings/general/general-settings.php:19
+msgid "Facebook"
+msgstr ""
+
+#: admin/partials/settings/general/general-settings.php:26
+msgid "Facebook Messenger"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:87
+msgid "Fade In and Out"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:84
+msgid "Flip Animation"
+msgstr ""
+
+#: admin/partials/settings/general/general-settings.php:28
+msgid "flipboard"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:39
+msgid "Floating Left"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:38
+msgid "Floating Right"
+msgstr ""
+
+#: admin/class-admin.php:103 admin/partials/admin-display.php:27
+msgid "General Settings"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:86
+msgid "Heartbeat Animation"
+msgstr ""
+
+#. URI of the plugin
+msgid "https://mokhtarbensaid.com"
+msgstr ""
+
+#: admin/partials/admin-display.php:9
+msgid "Invalid nonce verification!"
+msgstr ""
+
+#: admin/partials/settings/general/general-settings.php:21
+msgid "Linkedin"
+msgstr ""
+
+#. Author of the plugin
+msgid "Mokhtar Bensaid"
+msgstr ""
+
+#: admin/class-admin.php:161
+msgid "more advanced settings of your share icons"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:78
+msgid "No Animation"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:54
+msgid "Original Color"
+msgstr ""
+
+#: admin/partials/settings/general/general-settings.php:22
+msgid "Pinterest"
+msgstr ""
+
+#: admin/partials/settings/general/general-settings.php:11
+msgid "Platforms Enabled"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:79
+msgid "Pulse Animation"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:20
+msgid "Radio Buttons"
+msgstr ""
+
+#: admin/partials/settings/general/general-settings.php:25
+msgid "Reddit"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:21
+msgid "Rounded Buttons"
+msgstr ""
+
+#: admin/partials/admin-display.php:54
+msgid "Save Settings"
+msgstr ""
+
+#: admin/partials/admin-display.php:15
+msgid "Settings saved successfully."
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:80
+msgid "Shake Animation"
+msgstr ""
+
+#. Name of the plugin
+#: admin/class-admin.php:23 admin/class-admin.php:24
+msgid "Sharek Me"
+msgstr ""
+
+#: admin/partials/admin-display.php:22
+msgid "Sharek Me Settings"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:110
+msgid "Shore More Button After"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:102
+msgid "Space Between Buttons"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:22
+msgid "Square Buttons"
+msgstr ""
+
+#: admin/class-admin.php:110 admin/partials/admin-display.php:31
+msgid "Style Settings"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:82
+msgid "Swing Animation"
+msgstr ""
+
+#: admin/partials/settings/general/general-settings.php:24
+msgid "Telegram"
+msgstr ""
+
+#: admin/partials/settings/general/general-settings.php:20
+msgid "Twitter (X)"
+msgstr ""
+
+#: admin/partials/settings/general/general-settings.php:27
+msgid "viber"
+msgstr ""
+
+#: admin/partials/settings/general/general-settings.php:23
+msgid "Whatsapp"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:83
+msgid "Wobble Animation"
+msgstr ""
+
+#: admin/class-admin.php:273
+msgid "You dont enabled any of social media platform form General Section"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:85
+msgid "Zoom Animation"
+msgstr ""

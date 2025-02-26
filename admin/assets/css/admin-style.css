@@ -1,0 +1,399 @@
+.shrk_me-buttons .icons{
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+    margin-left: 30px;
+}
+
+.shrk_me-buttons .icons .icon i{
+    color: #fff;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    line-height: 40px;
+    text-align: center;
+    cursor: pointer;
+}
+.shrk_me-buttons.radio-button i{
+	border-radius: 50%;
+}
+.shrk_me-buttons.rounded-button i{
+	border-radius: 5px;
+}
+.shrk_me-buttons.square-button i{
+	border-radius: 0;
+}
+.shrk_me-buttons .icons .icon .fa-facebook-f{
+	background-color: #1877f2;
+}
+.shrk_me-buttons .icons .icon .fa-x-twitter{
+	background-color: #14171a;
+}
+.shrk_me-buttons .icons .icon .fa-linkedin-in{
+	background-color: #0a66c2;
+}
+.shrk_me-buttons .icons .icon .fa-pinterest{
+	background-color: #e60023;
+}
+.shrk_me-buttons .icons .icon .fa-whatsapp{
+	background-color: #075e54;
+}
+.shrk_me-buttons .icons .icon .fa-telegram{
+	background-color: #0088cc;
+}
+.shrk_me-buttons .icons .icon .fa-envelope{
+	background-color: #000000;
+}
+.shrk_me-buttons .icons .icon .fa-reddit{
+	background-color: #ff4500;
+}
+.shrk_me-buttons .icons .icon .fa-facebook-messenger{
+	background-color: #0084ff;
+}
+.shrk_me-buttons .icons .icon .fa-viber{
+	background-color: #59267c;
+}
+.shrk_me-buttons .icons .icon .fa-flipboard{
+	background-color: #e12828;
+}
+
+/**upgrade elements design**/
+
+.shrk-me-save-button {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    color: #fff;
+    background-color: #4caf50;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.shrk-me-save-button:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+}
+
+.shrk-me-save-button:active {
+    background-color: #3e8e41;
+    transform: scale(0.95);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.shrk-me-save-button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+    opacity: 0.6;
+    transform: none;
+    box-shadow: none;
+}
+
+.shrk-me-save-button.loading {
+    position: relative;
+    pointer-events: none;
+    opacity: 0.8;
+}
+
+.shrk-me-save-button.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 20px;
+    height: 20px;
+    border: 3px solid #fff;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+body {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+}
+
+.wrap > h1, .wrap > .nav-tab-wrapper, .wrap > form {
+    background: #ffffff; 
+    padding: 20px;
+    margin-bottom: 20px;
+    
+}
+
+.wrap h1 {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    width: fit-content;
+    font-weight: bold;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #4caf50;
+    padding-bottom: 10px;
+    gap: 10px;
+}
+
+.wrap h1 i {
+    font-size: 28px;
+    color: #4caf50;
+    transition: transform 0.3s ease;
+}
+.wrap h1:hover i {
+    transform: rotate(20deg);
+}
+
+
+.nav-tab-wrapper {
+    display: flex;
+    justify-content: flex-start;
+    border-bottom: 2px solid #ddd;
+    margin-bottom: 20px;
+    padding: 0;
+}
+
+.nav-tab {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-right: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    background-color: #fff;
+    color: #4caf50;
+    border: 1px solid #4caf50;
+    border-bottom: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.nav-tab:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+    color: #fff;
+}
+
+.nav-tab-active,
+.nav-tab:focus {
+    background-color: #4caf50;
+    color: #fff;
+    border-color: #4caf50 #4caf50 #fff;
+    font-weight: bold;
+    cursor: default;
+}
+
+.nav-tab i {
+    margin-right: 8px;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+form{
+    padding: 15px 15px;
+}
+form th {
+    text-align: left;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 15px;
+    background-color: #f9f9f9;
+    border-radius: 5px; 
+}
+
+form td {
+    background-color: #f9f9f9; 
+}
+
+form table {
+    
+    width: 100%;
+    border-collapse: collapse; 
+    margin-top: 20px;
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+.shrk-me-options,
+.shrk-me-posttypes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    background: #f9f9f9; 
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+
+.shrk-me-box {
+    text-align: center;
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.shrk-me-box:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+.shrk-me-box i {
+    font-size: 36px;
+    color: #4caf50;
+    margin-bottom: 10px;
+}
+
+.shrk-me-label {
+    display: block;
+    font-size: 14px;
+    color: #555;
+    margin-top: 10px;
+    font-weight: 700;
+}
+
+.shrk-me-posttypes .shrk-me-box {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.shrk-me-box .post-type-label {
+    font-size: 16px;
+    color: #333;
+    font-weight: 700;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 34px;
+    height: 20px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: 0.4s;
+    border-radius: 20px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 14px;
+    width: 14px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: #4caf50;
+}
+
+input:checked + .slider:before {
+    transform: translateX(14px);
+}
+
+.shrk-me-radio input[type="radio"] {
+    display: none;
+}
+
+.shrk-me-radio label {
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+    margin-right: 15px;
+    font-size: 16px;
+    color: #333;
+}
+
+.shrk-me-radio label span {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    margin-right: 8px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.shrk-me-radio input[type="radio"]:checked + label span {
+    border-color: #4caf50;
+    background-color: #4caf50;
+}
+
+.shrk-me-radio input[type="radio"]:checked + label span::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 10px;
+    height: 10px;
+    background-color: #fff;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.shrk-me-select {
+    position: relative;
+    display: inline-block;
+    width: 200px;
+}
+
+.shrk-me-select select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none; 
+    display: block;
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    background-color: #fff;
+    cursor: pointer;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.shrk-me-select select:hover {
+    border-color: #4caf50;
+}
+
+.shrk-me-select select:focus {
+    border-color: #4caf50;
+    box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+}
+
+@keyframes spin {
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
