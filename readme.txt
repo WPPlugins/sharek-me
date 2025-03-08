@@ -4,7 +4,7 @@ Tags: share posts, post types, ready translations
 Requires at least: 5.8
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -56,6 +56,8 @@ This plugin does not directly communicate with these external services. It simpl
 = 1.0.0 =
 This is the first release of Sharek Me. No upgrade instructions at this time.
 
+= 1.2.0 =
+Some technical fixes
 
 == Screenshots ==
 1. General Settings view screenshot-1.jpg

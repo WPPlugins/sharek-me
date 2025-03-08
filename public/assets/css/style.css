@@ -94,19 +94,19 @@
     display: flex;
     align-items: center;
     column-gap: 10px;
-    position: absolute;
-    bottom: 70px;
-      
 }
 .shrk_me-buttons.floating-left .more-icons.show,
 .shrk_me-buttons.floating-right .more-icons.show{
     flex-direction: column;
     row-gap: 5px;
     margin: 0;
-    left: 70px;
 }
-
-
+.shrk_me-buttons.floating-left .more-icons.show{
+    left: 45px;
+}
+.shrk_me-buttons.floating-right .more-icons.show{
+    right: 45px;
+}
 .shrk_me-buttons .more-button.icon {
     cursor: pointer;
 }

@@ -1,10 +1,11 @@
 <?php
 /**
  * Plugin Name: Sharek Me
- * Plugin URI:  https://mokhtarbensaid.com
+ * Plugin URI:  https://wordpress.org/plugins/sharek-me/
  * Description: Easy social media sharing for WordPress, with customizable buttons for platforms like Facebook, Twitter, and LinkedIn and more.
- * Version:     1.0.0
+ * Version:     1.2.0
  * Author:      Mokhtar Bensaid
+ * Author URI:  https://mokhtarbensaid.com
  * License:     GPL-2.0+
  * Text Domain: sharek-me
  * Domain Path: /languages
