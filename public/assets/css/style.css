@@ -25,7 +25,7 @@
 .shrk_me-buttons .icons{
     display: flex;
     align-items: center;
-    column-gap: 10px;
+    column-gap: 5px;
     list-style: none !important;
     padding: 0;
     margin: 0;
@@ -82,6 +82,10 @@
 .shrk_me-buttons .icons .icon .fa-flipboard{
 	background-color: #e12828;
 }
+.shrk_me-buttons .icons .icon .fa-clone{
+	background-color: #720eec;
+    font-size: 18px;
+}
 
 .shrk_me-buttons .more-icons {
     display: none;
@@ -93,7 +97,7 @@
 .shrk_me-buttons .more-icons.show {
     display: flex;
     align-items: center;
-    column-gap: 10px;
+    column-gap: 5px;
 }
 .shrk_me-buttons.floating-left .more-icons.show,
 .shrk_me-buttons.floating-right .more-icons.show{
@@ -102,10 +106,10 @@
     margin: 0;
 }
 .shrk_me-buttons.floating-left .more-icons.show{
-    left: 45px;
+    left: 30px;
 }
 .shrk_me-buttons.floating-right .more-icons.show{
-    right: 45px;
+    right: 30px;
 }
 .shrk_me-buttons .more-button.icon {
     cursor: pointer;
@@ -292,4 +296,53 @@
     100% {
         transform: scale(1);
     }
+}
+/**mobile view**/
+@media (max-width: 921px) {
+    .shrk_me-buttons.bottom-bar {
+        background-color: #fff;
+        position: fixed;
+        right: 0;
+        left: 0;
+        bottom: 0;
+        z-index: 99999;
+        width: 100%;
+        margin: 0 !important;
+        height: 40px;
+        transform: unset !important;
+        -webkit-transform: unset !important;
+        -moz-transform: unset !important;
+        -ms-transform: unset !important;
+        -o-transform: unset !important;
+}
+    .shrk_me-buttons.bottom-bar .icons,
+    .shrk_me-buttons.bottom-bar .more-icons.show {
+        flex-direction: initial;
+        align-items: center;
+        justify-content: space-between;
+        column-gap: 0 !important;
+    }
+    .shrk_me-buttons .more-icons.show {
+        position: absolute;
+        bottom: 40px;
+        right: 0;
+        left: 0;
+        width: 100%;
+        height: 40px;
+    }
+    .shrk_me-buttons.normal-view .more-icons.show {
+        position: inherit;
+    }
+    .shrk_me-buttons.bottom-bar .icons .icon,
+    .shrk_me-buttons.bottom-bar .more-icons.show .icon{
+        flex: 1;
+    }
+    .shrk_me-buttons.bottom-bar i{
+        width: 100% !important;
+        border-radius: 0 !important;
+        -webkit-border-radius: 0 !important;
+        -moz-border-radius: 0 !important;
+        -ms-border-radius: 0 !important;
+        -o-border-radius: 0 !important;
+    }    
 }

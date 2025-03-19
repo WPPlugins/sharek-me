@@ -13,3 +13,25 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 });
+
+jQuery(document).ready(function ($) {
+  ("use strict");
+
+  $("#shrk_me_button_clone").on("click", function (e) {
+    e.preventDefault();
+    let url = $(this).attr("data-url");
+
+    let $tempInput = $("<input>");
+    $("body").append($tempInput);
+    $tempInput.val(url).select();
+    document.execCommand("copy");
+    $tempInput.remove();
+    
+    $(this).find("i").css("color", "#4caf50");
+    setTimeout(() => {
+      $(this).find("i").css("color", "");
+    }, 1000);
+
+  });
+
+});

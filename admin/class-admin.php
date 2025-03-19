@@ -25,14 +25,32 @@ class Shrk_Me_Admin {
             'manage_options',
             'sharek-me',
             [$this, 'shrk_me_display_admin_page'],
-            'dashicons-share',
+            SHRKME_URL . 'admin/assets/img/logo.svg',
             90
         );
+
+		add_submenu_page(
+			'sharek-me',
+			__( 'Settings', 'sharek-me' ),
+			__( 'Settings', 'sharek-me' ),
+			'manage_options',
+			'sharek-me',
+			[$this, 'shrk_me_display_admin_page']
+		);
+
+		add_submenu_page(
+			'sharek-me',
+			__( 'Instructions', 'sharek-me' ),
+			__( 'Instructions', 'sharek-me' ),
+			'manage_options',
+			'sharek-me-instructions',
+			[$this, 'shrk_me_display_instructions_page']
+		);
     }
 
     public function shrk_me_enqueue_admin_assets($hook_suffix) {
         // Verify that files are only loaded on the plugin page.
-        if ($hook_suffix === 'toplevel_page_sharek-me') {
+		if (in_array($hook_suffix, ['toplevel_page_sharek-me', 'sharek-me_page_sharek-me-instructions'])) {
             // Load admin CSS files.
             
             wp_enqueue_style(
@@ -57,6 +75,7 @@ class Shrk_Me_Admin {
             );
             
             // load JS.
+
             wp_enqueue_script(
                 'shrk-me-admin-spectrum', // ID
                 SHRKME_URL . 'admin/assets/js/spectrum.min.js', // file path
@@ -65,11 +84,11 @@ class Shrk_Me_Admin {
                 true // load in the footer?
             );            
 
-
+			wp_enqueue_script( 'jquery-ui-sortable' );
             wp_enqueue_script(
                 'shrk-me-admin-script', // ID
                 SHRKME_URL . 'admin/assets/js/admin-script.js', // file path
-                ['jquery'], // dependencies
+                ['jquery', 'jquery-ui-sortable'], // dependencies
                 SHRKME_VERSION, // plugin version
                 true // load in the footer?
             );
@@ -78,10 +97,7 @@ class Shrk_Me_Admin {
     } 
 
 	public function shrk_me_sanitize_array( $input ) {
-		if ( is_array( $input ) ) {
-			return array_map( 'sanitize_text_field', $input );
-		}
-		return sanitize_text_field( $input );
+		return is_array( $input ) ? array_map( 'sanitize_text_field', $input ) : array();
 	}
 		
     /**
@@ -97,9 +113,12 @@ class Shrk_Me_Admin {
     }
 
     public function shrk_me_display_admin_page() {
-        require_once SHRKME_PATH . 'admin/partials/admin-display.php';
+        require_once SHRKME_PATH . 'admin/partials/admin-settings-display.php';
     }
 
+    public function shrk_me_display_instructions_page() {
+        require_once SHRKME_PATH . 'admin/partials/admin-instructions-display.php';
+    }
 
     /**
      * Add Settings sections for plugin options
@@ -186,7 +205,11 @@ class Shrk_Me_Admin {
 		<fieldset class="shrk-me-options">
 			<?php foreach ($options as $option_key => $option_label) { ?>
 				<div class="shrk-me-box">
-					<i class="fa-brands fa-<?php echo esc_attr($option_key); ?>"></i>
+					<?php if($option_key == 'clone'): ?>
+						<i class="fa-regular fa-<?php echo esc_attr($option_key); ?>"></i>
+					<?php else: ?>
+						<i class="fa-brands fa-<?php echo esc_attr($option_key); ?>"></i>
+					<?php endif; ?>	
 					<label class="switch">
 						<input type="checkbox" name="<?php echo esc_attr($name); ?>[]" value="<?php echo esc_attr($option_key); ?>" <?php echo is_array($value) && in_array($option_key, $value) ? 'checked' : ''; ?>>
 						<span class="slider"></span>
@@ -197,6 +220,42 @@ class Shrk_Me_Admin {
 		</fieldset>	
 		<?php 
 
+	}
+
+	public function shrk_me_markup_shortcode_field_callback( $args ){
+
+		if (!is_array($args)) {
+			return null;
+		}
+
+		$name = ( isset( $args['name'] ) ) ? $args[ 'name' ] : '';
+		$value = ( isset( $args['value'] ) ) ? $args[ 'value' ]  : '';
+		
+		?>
+
+			<fieldset class="shrk-me-shortcode">
+				<div class="shrk-me-box">
+					<label class="switch">
+						<input type="checkbox" name="<?php echo esc_attr($name); ?>" <?php echo checked($value, 'on', true ); ?>>
+						<span class="slider"></span>
+					</label>
+					<span class="post-type-label"><?php echo esc_html__( 'Yes', 'sharek-me' ); ?></span>
+				</div>
+				<div class="shrk-me-box">
+					<?php 
+					echo wp_kses_post( 
+						sprintf( 
+							/* translators: %s is the a link */
+							__( 'Read more how to fire  <a href="%s" target="_blank">Shortcode</a>.', 'sharek-me' ), 
+							esc_url('admin.php?page=sharek-me-instructions')
+						) 
+					);
+					?>
+				</div>
+			</fieldset>
+
+
+		<?php
 	}
 
 	public function shrk_me_markup_posttypes_fields_callback( $args ){
@@ -219,6 +278,7 @@ class Shrk_Me_Admin {
 		if ( $post_types ) { ?>
 
 			<fieldset class="shrk-me-posttypes">
+
 				<?php 
 				foreach ($post_types as $post_type) { 
 					$checked = ( is_array( $value ) && in_array( $post_type, $value )  ) ? 'checked' : '';
@@ -267,7 +327,13 @@ class Shrk_Me_Admin {
 							<ul class="icons">
 								<?php 
 									foreach ($shrk_me_platforms_enabled as $platform) { ?>
-										<li class="icon"><i class="fa-brands fa-<?php echo esc_attr( $platform ); ?>"></i></li>
+										<li class="icon">
+											<?php if($platform == 'clone'): ?>
+												<i class="fa-regular fa-<?php echo esc_attr( $platform ); ?>"></i>
+											<?php else: ?>
+												<i class="fa-brands fa-<?php echo esc_attr( $platform ); ?>"></i>
+											<?php endif; ?>	
+										</li>
 									<?php
 									}
 								?>
@@ -345,6 +411,33 @@ class Shrk_Me_Admin {
 	
 	}
 
+	public function shrk_me_markup_mobile_view_callback( $args ){
+
+		if ( ! is_array( $args ) ) {
+			return null;
+		}
+
+		$name = ( isset( $args['name'] ) ) ? $args[ 'name' ] : '';
+		$value = ( isset( $args['value'] ) ) ? $args[ 'value' ] : '';
+		$options = ( isset( $args['options'] ) && is_array( $args['options'] ) ) ? $args[ 'options' ] : array();
+		?>
+		<fieldset class="shrk-me-radio">
+				<?php 
+				foreach ($options as $option_key => $option_label) { ?>
+					<div class="hgs-buttons <?php echo esc_attr( $option_key ); ?>">
+						<input type="radio" id="placement_<?php echo esc_attr( $option_key ); ?>" name="<?php echo esc_attr( $name ) ?>" value="<?php echo esc_attr( $option_key ); ?>" <?php checked( $option_key, $value, true ); ?>>
+						<label for="placement_<?php echo esc_attr( $option_key ); ?>">
+							<span></span>
+							<?php echo esc_html( $option_label ); ?>
+						</label>
+					</div>
+				<?php }
+				?>	 		
+		</fieldset>
+		<?php 
+	
+	}
+	
 	public function shrk_me_markup_button_animation_callback( $args ){
 
 		if (!is_array($args)) {
@@ -387,6 +480,35 @@ class Shrk_Me_Admin {
 	/*
 		* Advanced Settings Methods
 	*/
+
+	public function shrk_me_markup_platforms_order_callback( $args ){
+
+		if ( ! is_array( $args ) ) {
+			return null;
+		}
+
+		$name = ( isset( $args[ 'name' ] ) ) ? $args[ 'name' ] : '';
+		$options = ( isset( $args['options'] ) && is_array( $args['options'] ) ) ? $args[ 'options' ] : array();
+		
+		echo '<div class="shrk_me-buttons '. esc_attr( get_option('shrk_me_button_design', 'radio-button') ) .'">';
+		echo '<ul id="shrk-me-sortable-platforms" class="icons">';
+		foreach ($options as $option ) { ?>
+
+			<li class="icon" data-value="<?php echo esc_attr( $option ) ?>">
+				<?php if($option == 'clone'): ?>
+					<i class="fa-regular fa-<?php echo esc_attr( $option ) ?>"></i>
+				<?php else: ?>
+					<i class="fa-brands fa-<?php echo esc_attr( $option ) ?>"></i>
+				<?php endif; ?>
+				<input type="hidden" name="<?php echo esc_attr($name); ?>[]" value="<?php echo esc_attr($option); ?>">
+			</li>
+		<?php
+		}
+		echo '</ul>';
+		echo '</div>';
+
+		
+	}
 	
 	public function shrk_me_markup_custom_css_field_callback(){ ?>
 		<textarea id="shrk_me_custom_css" name="shrk_me_custom_css" cols="80" rows="10"><?php echo esc_html( get_option( 'shrk_me_custom_css' ) ); ?></textarea>

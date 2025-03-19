@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Sharek Me\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-01-28 20:43+0000\n"
+"POT-Creation-Date: 2025-03-19 08:25+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: \n"
@@ -16,11 +16,23 @@ msgstr ""
 "X-Loco-Version: 2.7.1; wp-6.7.1\n"
 "X-Domain: sharek-me"
 
-#: admin/class-admin.php:117
+#: admin/partials/admin-instructions-display.php:28
+msgid "1. General Settings"
+msgstr ""
+
+#: admin/partials/admin-instructions-display.php:32
+msgid "2. Style Settings"
+msgstr ""
+
+#: admin/partials/admin-instructions-display.php:35
+msgid "3. Advanced Settings"
+msgstr ""
+
+#: admin/class-admin.php:143
 msgid "Advance Settings"
 msgstr ""
 
-#: admin/partials/admin-display.php:35
+#: admin/partials/admin-settings-display.php:39
 msgid "Advanced Settings"
 msgstr ""
 
@@ -28,19 +40,23 @@ msgstr ""
 msgid "After Content"
 msgstr ""
 
-#: admin/partials/settings/style/style-settings.php:81
+#: admin/partials/settings/style/style-settings.php:55
+msgid "Bottom bar"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:97
 msgid "Bounce Animation"
 msgstr ""
 
-#: admin/partials/settings/style/style-settings.php:70
+#: admin/partials/settings/style/style-settings.php:86
 msgid "Buttons Animation"
 msgstr ""
 
-#: admin/partials/settings/style/style-settings.php:46
+#: admin/partials/settings/style/style-settings.php:62
 msgid "Buttons Color"
 msgstr ""
 
-#: admin/partials/settings/style/style-settings.php:62
+#: admin/partials/settings/style/style-settings.php:78
 msgid "Buttons Custom Color"
 msgstr ""
 
@@ -52,20 +68,30 @@ msgstr ""
 msgid "Buttons Placement"
 msgstr ""
 
-#: admin/class-admin.php:155
+#: admin/class-admin.php:181
 msgid "control your share icons you want to show"
 msgstr ""
 
-#: admin/partials/settings/style/style-settings.php:55
-#: admin/partials/settings/style/style-settings.php:94
+#: admin/partials/settings/general/general-settings.php:29
+msgid "Copy Link"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:71
+#: admin/partials/settings/style/style-settings.php:110
 msgid "Custom Color"
 msgstr ""
 
-#: admin/partials/settings/advanced/advanced-settings.php:11
+#: admin/partials/settings/advanced/advanced-settings.php:26
 msgid "Custom CSS"
 msgstr ""
 
-#: admin/class-admin.php:158
+#: admin/partials/admin-instructions-display.php:33
+msgid ""
+"Customize the appearance of the sharing buttons. You can change the button "
+"shapes, colors, and placement (floating or inline)."
+msgstr ""
+
+#: admin/class-admin.php:184
 msgid "customize your share icons using these style settings"
 msgstr ""
 
@@ -75,8 +101,12 @@ msgid ""
 "platforms like Facebook, Twitter, and LinkedIn and more."
 msgstr ""
 
-#: admin/partials/settings/general/general-settings.php:36
+#: admin/partials/settings/general/general-settings.php:49
 msgid "Enable in Post Types"
+msgstr ""
+
+#: admin/partials/settings/general/general-settings.php:37
+msgid "Enable Shortcode?"
 msgstr ""
 
 #: admin/partials/settings/general/general-settings.php:19
@@ -87,16 +117,16 @@ msgstr ""
 msgid "Facebook Messenger"
 msgstr ""
 
-#: admin/partials/settings/style/style-settings.php:87
+#: admin/partials/settings/style/style-settings.php:103
 msgid "Fade In and Out"
 msgstr ""
 
-#: admin/partials/settings/style/style-settings.php:84
+#: admin/partials/settings/style/style-settings.php:100
 msgid "Flip Animation"
 msgstr ""
 
 #: admin/partials/settings/general/general-settings.php:28
-msgid "flipboard"
+msgid "Flipboard"
 msgstr ""
 
 #: admin/partials/settings/style/style-settings.php:39
@@ -107,19 +137,49 @@ msgstr ""
 msgid "Floating Right"
 msgstr ""
 
-#: admin/class-admin.php:103 admin/partials/admin-display.php:27
+#: admin/class-admin.php:129 admin/partials/admin-settings-display.php:31
 msgid "General Settings"
 msgstr ""
 
-#: admin/partials/settings/style/style-settings.php:86
+#: admin/partials/settings/style/style-settings.php:102
 msgid "Heartbeat Animation"
 msgstr ""
 
-#. URI of the plugin
+#: admin/partials/admin-instructions-display.php:12
+msgid "How to Use Shortcodes"
+msgstr ""
+
+#. Author URI of the plugin
 msgid "https://mokhtarbensaid.com"
 msgstr ""
 
-#: admin/partials/admin-display.php:9
+#. URI of the plugin
+msgid "https://wordpress.org/plugins/sharek-me/"
+msgstr ""
+
+#. %s is the a link
+#: admin/partials/admin-instructions-display.php:47
+#, php-format
+msgid ""
+"If you have any questions or need assistance, feel free to leave it in <a "
+"href=\"%s\" target=\"_blank\">support page</a>."
+msgstr ""
+
+#. %s is the a link
+#: admin/partials/admin-instructions-display.php:64
+#, php-format
+msgid ""
+"If you love the plugin <strong>Sharek Me</strong>, please leave a <a "
+"href=\"%s\" target=\"_blank\">positive review</a> to help me improve. Thank "
+"you!"
+msgstr ""
+
+#: admin/class-admin.php:43 admin/class-admin.php:44
+#: admin/partials/admin-instructions-display.php:9
+msgid "Instructions"
+msgstr ""
+
+#: admin/partials/admin-settings-display.php:14
 msgid "Invalid nonce verification!"
 msgstr ""
 
@@ -127,19 +187,31 @@ msgstr ""
 msgid "Linkedin"
 msgstr ""
 
+#: admin/partials/settings/style/style-settings.php:46
+msgid "Mobile View"
+msgstr ""
+
 #. Author of the plugin
 msgid "Mokhtar Bensaid"
 msgstr ""
 
-#: admin/class-admin.php:161
+#: admin/class-admin.php:187
 msgid "more advanced settings of your share icons"
 msgstr ""
 
-#: admin/partials/settings/style/style-settings.php:78
+#: admin/partials/admin-instructions-display.php:41
+msgid "Need Help?"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:94
 msgid "No Animation"
 msgstr ""
 
 #: admin/partials/settings/style/style-settings.php:54
+msgid "Normal view"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:70
 msgid "Original Color"
 msgstr ""
 
@@ -151,12 +223,32 @@ msgstr ""
 msgid "Platforms Enabled"
 msgstr ""
 
-#: admin/partials/settings/style/style-settings.php:79
+#: admin/partials/settings/advanced/advanced-settings.php:12
+msgid "Platforms Order"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:95
 msgid "Pulse Animation"
 msgstr ""
 
 #: admin/partials/settings/style/style-settings.php:20
 msgid "Radio Buttons"
+msgstr ""
+
+#: admin/partials/admin-instructions-display.php:57
+msgid "Rate my Plugin"
+msgstr ""
+
+#. %s is the a link
+#: admin/class-admin.php:249
+#, php-format
+msgid "Read more how to fire  <a href=\"%s\" target=\"_blank\">Shortcode</a>."
+msgstr ""
+
+#: admin/partials/admin-instructions-display.php:36
+msgid ""
+"Rearrange the order of the social media icons using a drag-and-drop "
+"interface. Additionally, you can add custom CSS to fine-tune the styles."
 msgstr ""
 
 #: admin/partials/settings/general/general-settings.php:25
@@ -167,15 +259,24 @@ msgstr ""
 msgid "Rounded Buttons"
 msgstr ""
 
-#: admin/partials/admin-display.php:54
+#: admin/partials/admin-settings-display.php:58
 msgid "Save Settings"
 msgstr ""
 
-#: admin/partials/admin-display.php:15
+#: admin/class-admin.php:34 admin/class-admin.php:35
+#: admin/partials/admin-settings-display.php:26
+msgid "Settings"
+msgstr ""
+
+#: admin/partials/admin-instructions-display.php:24
+msgid "Settings Overview"
+msgstr ""
+
+#: admin/partials/admin-settings-display.php:20
 msgid "Settings saved successfully."
 msgstr ""
 
-#: admin/partials/settings/style/style-settings.php:80
+#: admin/partials/settings/style/style-settings.php:96
 msgid "Shake Animation"
 msgstr ""
 
@@ -184,15 +285,17 @@ msgstr ""
 msgid "Sharek Me"
 msgstr ""
 
-#: admin/partials/admin-display.php:22
-msgid "Sharek Me Settings"
+#: admin/partials/settings/style/style-settings.php:126
+msgid "Show \"More\" Button After"
 msgstr ""
 
-#: admin/partials/settings/style/style-settings.php:110
-msgid "Shore More Button After"
+#: admin/partials/admin-instructions-display.php:20
+msgid ""
+"Simply paste this shortcode in any post, page, or widget to display the "
+"sharing buttons."
 msgstr ""
 
-#: admin/partials/settings/style/style-settings.php:102
+#: admin/partials/settings/style/style-settings.php:118
 msgid "Space Between Buttons"
 msgstr ""
 
@@ -200,11 +303,11 @@ msgstr ""
 msgid "Square Buttons"
 msgstr ""
 
-#: admin/class-admin.php:110 admin/partials/admin-display.php:31
+#: admin/class-admin.php:136 admin/partials/admin-settings-display.php:35
 msgid "Style Settings"
 msgstr ""
 
-#: admin/partials/settings/style/style-settings.php:82
+#: admin/partials/settings/style/style-settings.php:98
 msgid "Swing Animation"
 msgstr ""
 
@@ -212,26 +315,62 @@ msgstr ""
 msgid "Telegram"
 msgstr ""
 
+#: admin/partials/admin-instructions-display.php:25
+msgid "The plugin provides three main settings sections:"
+msgstr ""
+
+#: admin/partials/admin-instructions-display.php:29
+msgid ""
+"This section allows you to manage the visibility of sharing buttons. You can "
+"enable or disable specific platforms and choose the post types where the "
+"buttons should appear."
+msgstr ""
+
 #: admin/partials/settings/general/general-settings.php:20
 msgid "Twitter (X)"
 msgstr ""
 
 #: admin/partials/settings/general/general-settings.php:27
-msgid "viber"
+msgid "Viber"
 msgstr ""
 
 #: admin/partials/settings/general/general-settings.php:23
 msgid "Whatsapp"
 msgstr ""
 
-#: admin/partials/settings/style/style-settings.php:83
+#: admin/partials/settings/style/style-settings.php:99
 msgid "Wobble Animation"
 msgstr ""
 
-#: admin/class-admin.php:273
+#: admin/class-admin.php:242
+msgid "Yes"
+msgstr ""
+
+#: admin/partials/admin-instructions-display.php:30
+msgid ""
+"You can also use the shortcode, Note that you can use shortcode only or post "
+"type only not the both."
+msgstr ""
+
+#: admin/partials/admin-instructions-display.php:13
+msgid ""
+"You can easily display the sharing buttons anywhere on your website using "
+"the following shortcode:"
+msgstr ""
+
+#: admin/class-admin.php:344
 msgid "You dont enabled any of social media platform form General Section"
 msgstr ""
 
-#: admin/partials/settings/style/style-settings.php:85
+#. %s is the a link
+#: includes/functions.php:25
+#, php-format
+msgid ""
+"You have used: <strong>Sharek Me</strong> for over 7 days! If you love the "
+"plugin, please leave a <a href=\"%s\" target=\"_blank\">positive review</a> "
+"to help me improve. Thank you!"
+msgstr ""
+
+#: admin/partials/settings/style/style-settings.php:101
 msgid "Zoom Animation"
 msgstr ""

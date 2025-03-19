@@ -23,8 +23,7 @@ if ( isset( $sanitized_settings_updated ) && $sanitized_settings_updated ) {
 ?>
 <div class="wrap">
     <h1>
-        <i class="fas fa-share-alt"></i>
-        <?php esc_html_e( 'Sharek Me Settings', 'sharek-me' ); ?>
+        <?php esc_html_e( 'Settings', 'sharek-me' ); ?>
     </h1>
     <h2 class="nav-tab-wrapper">
         <a href="<?php echo esc_url( wp_nonce_url( '?page=sharek-me&tab=general', 'sharek_me_tab_change' ) ); ?>" 

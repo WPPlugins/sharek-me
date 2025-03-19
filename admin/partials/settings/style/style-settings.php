@@ -15,7 +15,7 @@ add_settings_field(
 	'shrk_me_style_section',
 	array(
 		'name' => 'shrk_me_button_design',
-		'value' => get_option( 'shrk_me_button_design' ),
+		'value' => get_option( 'shrk_me_button_design', 'radio-button' ),
 		'options' => array(
 			'radio-button' => __( 'Radio Buttons', 'sharek-me' ),
 			'rounded-button' => __( 'Rounded Buttons', 'sharek-me' ),
@@ -32,7 +32,7 @@ add_settings_field(
 	'shrk_me_style_section',
 	array(
 		'name' => 'shrk_me_button_placement',
-		'value' => get_option( 'shrk_me_button_placement' ),
+		'value' => get_option( 'shrk_me_button_placement', 'after-content' ),
 		'options' => array(
 			'after-content' => __( 'After Content', 'sharek-me' ),
 			'floating-right' => __( 'Floating Right', 'sharek-me' ),
@@ -42,6 +42,22 @@ add_settings_field(
 );	
 
 add_settings_field( 
+	'shrk-me-mobile-view', 
+	__( 'Mobile View', 'sharek-me' ), 
+	array( $this, 'shrk_me_markup_mobile_view_callback' ), 
+	'shrk-me-style-settings-page', 
+	'shrk_me_style_section',
+	array(
+		'name' => 'shrk_me_mobile_view',
+		'value' => get_option( 'shrk_me_mobile_view', 'normal-view' ),
+		'options' => array(
+			'normal-view' => __( 'Normal view', 'sharek-me' ),
+			'bottom-bar' => __( 'Bottom bar', 'sharek-me' ),
+		)
+	)
+);
+
+add_settings_field( 
 	'shrk-me-button-color', 
 	__( 'Buttons Color', 'sharek-me' ), 
 	array( $this, 'shrk_me_markup_button_color_callback' ), 
@@ -49,7 +65,7 @@ add_settings_field(
 	'shrk_me_style_section',
 	array(
 		'name' => 'shrk_me_button_color',
-		'value' => get_option( 'shrk_me_button_color' ),
+		'value' => get_option( 'shrk_me_button_color', 'color-original' ),
 		'options' => array(
 			'color-original' => __( 'Original Color', 'sharek-me' ),
 			'color-custom' => __( 'Custom Color', 'sharek-me' )
@@ -73,7 +89,7 @@ add_settings_field(
 	'shrk_me_style_section',
 	array(
 		'name' => 'shrk_me_button_animation',
-		'value' => get_option( 'shrk_me_button_animation' ),
+		'value' => get_option( 'shrk_me_button_animation', 'no-animation' ),
 		'options' => array(
 			'no-animation'		=> __( 'No Animation', 'sharek-me' ),
 			'pulse-animation'		=> __( 'Pulse Animation', 'sharek-me' ),
@@ -107,7 +123,7 @@ add_settings_field(
 
 add_settings_field( 
 	'shrk-me-more-button-after', 
-	__( 'Show More Button After', 'sharek-me' ), 
+	__( 'Show "More" Button After', 'sharek-me' ), 
 	array( $this, 'shrk_me_markup_show_more_button_after_callback' ), 
 	'shrk-me-style-settings-page', 
 	'shrk_me_style_section'

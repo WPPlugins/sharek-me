@@ -1,10 +1,10 @@
 === Sharek Me ===
 Contributors: mokhtarbsaid
-Tags: share posts, post types, ready translations
+Tags: share posts, social media, shortcode, مشاركة
 Requires at least: 5.8
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 1.2.0
+Stable tag: 2.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,11 +14,16 @@ Easy social media sharing for WordPress, with customizable buttons for platforms
 
 Sharek Me – Social Media Sharing Plugin
 
-Sharek Me is a powerful WordPress plugin designed to enhance user engagement by allowing seamless social media sharing of your posts and pages. This plugin offers an easy-to-use, customizable interface for displaying sharing buttons across various social platforms like Facebook, Twitter, LinkedIn, Pinterest, WhatsApp, and more.
+* Sharek Me is a powerful WordPress plugin designed to enhance user engagement by allowing seamless social media sharing of your posts and pages. This plugin offers an easy-to-use, customizable interface for displaying sharing buttons across various social platforms: Facebook, Twitter(X), LinkedIn, Pinterest, WhatsApp, Telegram, Reddit, Facebook Messenger, Viber, Flipboard.
 
-With flexible settings, you can control which social networks are displayed, adjust button styles and placement, and choose from various design options to match your site’s branding. Whether you prefer simple, clean buttons or a dynamic sharing experience with animations, Sharek Me provides the tools to enhance your content’s reach.
+* With flexible settings, you can control which social networks are displayed, adjust button styles and placement, and choose from various design options to match your site’s branding. Whether you prefer simple, clean buttons or a dynamic sharing experience with animations, Sharek Me provides the tools to enhance your content’s reach.
 
-Ideal for bloggers, marketers, and businesses looking to improve their social media presence, Sharek Me makes sharing content as easy as a click, all while keeping your site looking sleek and 
+* Ideal for bloggers, marketers, and businesses looking to improve their social media presence, Sharek Me makes sharing content as easy as a click, all while keeping your site looking sleek and 
+
+* It offers shortcode [sharek_me] to the plugin, allowing users to place the sharing buttons anywhere on the website—inside posts, pages, widgets, or even custom templates.
+
+= Translations =
+* Arabic
 
 == Installation ==
 
@@ -54,16 +59,28 @@ This plugin does not directly communicate with these external services. It simpl
 == Upgrade Notice ==
 
 = 1.0.0 =
-This is the first release of Sharek Me. No upgrade instructions at this time.
+* This is the first release of Sharek Me. No upgrade instructions at this time.
 
 = 1.2.0 =
-Some technical fixes
+* Some technical fixes
+
+= 2.0.0 =
+* Add new share button for copy url
+* Implement a bottom bar for mobile view.
+* Enable drag-and-drop functionality for platform ordering.
+* Introduce a shortcode to place the share button anywhere on the site.
+* Create a dedicated instructions page for better usability.
+* Add a custom icon to the admin menu for easy identification.
+* Apply various technical improvements and bug fixes.
 
 == Screenshots ==
-1. General Settings view screenshot-1.jpg
-1. Style Settings view screenshot-2.jpg
-1. Advanced Settings view screenshot-3.jpg
+1. General settings view screenshot-1.jpg
+2. Style settings view screenshot-2.jpg
+2. Style settings view screenshot-3.jpg
+3. Advanced settings view screenshot-4.jpg
 
+= Support = 
+For any issues or feature requests, please create topic in the [forum](https://wordpress.org/support/plugin/sharek-me/).  
 
 == Frequently Asked Questions ==
 = What is Sharek Me? =
@@ -78,9 +95,6 @@ Yes, you can customize the design, colors, animations, and placement of the butt
 = How do I enable or disable platforms? =
 You can enable or disable platforms through the plugin’s "General Settings" page.
 
-= Is it easy to install? =
-Yes, it’s simple to install like any other WordPress plugin.
-
 = Can I use it with any WordPress theme? =
 Yes, it works with any WordPress theme.
 
@@ -88,8 +102,5 @@ Yes, it works with any WordPress theme.
 No, Sharek Me is lightweight and optimized for performance.
 
 = Is there a free version? =
-Yes, Sharek Me offers a free version with essential features.
-
-= What PHP version is required? =
-This plugin requires PHP 7.4 or higher.
+Yes, Sharek Me is fully free with all features.
 

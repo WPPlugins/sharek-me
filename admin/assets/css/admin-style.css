@@ -56,7 +56,10 @@
 .shrk_me-buttons .icons .icon .fa-flipboard{
 	background-color: #e12828;
 }
-
+.shrk_me-buttons .icons .icon .fa-clone{
+	background-color: #720eec;
+    font-size: 18px;
+}
 /**upgrade elements design**/
 
 .shrk-me-save-button {
@@ -112,17 +115,15 @@
     border-radius: 50%;
     animation: spin 0.8s linear infinite;
 }
-
+/**Admin**/
 body {
     background: rgba(255, 255, 255, 0.9);
     padding: 20px;
 }
 
-.wrap > h1, .wrap > .nav-tab-wrapper, .wrap > form {
-    background: #ffffff; 
+.wrap > h1, .wrap > .nav-tab-wrapper {
     padding: 20px;
     margin-bottom: 20px;
-    
 }
 
 .wrap h1 {
@@ -146,6 +147,24 @@ body {
     transform: rotate(20deg);
 }
 
+form {
+    background: #f9f9f9; 
+    padding: 20px;
+    width: 100%;
+    border-collapse: collapse; 
+    margin-top: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+form th {
+    text-align: left;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px; 
+}
 
 .nav-tab-wrapper {
     display: flex;
@@ -189,36 +208,9 @@ body {
     vertical-align: middle;
 }
 
-form{
-    padding: 15px 15px;
-}
-form th {
-    text-align: left;
-    font-size: 16px;
-    font-weight: bold;
-    padding: 10px 15px;
-    background-color: #f9f9f9;
-    border-radius: 5px; 
-}
-
-form td {
-    background-color: #f9f9f9; 
-}
-
-form table {
-    
-    width: 100%;
-    border-collapse: collapse; 
-    margin-top: 20px;
-    background-color: #fff;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-    border-radius: 10px;
-    overflow: hidden;
-}
-
-
 .shrk-me-options,
-.shrk-me-posttypes {
+.shrk-me-posttypes,
+.shrk-me-shortcode {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
     gap: 20px;
@@ -259,7 +251,8 @@ form table {
     font-weight: 700;
 }
 
-.shrk-me-posttypes .shrk-me-box {
+.shrk-me-posttypes .shrk-me-box,
+.shrk-me-shortcode .shrk-me-box {
     display: flex;
     align-items: center;
     margin-bottom: 12px;
@@ -396,4 +389,47 @@ input:checked + .slider:before {
     to {
         transform: translate(-50%, -50%) rotate(360deg);
     }
+}
+
+#shrk-me-instructions {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.shrk-me-code-snippet {
+    position: relative;
+    background: #f4f4f4;
+    padding: 10px;
+    border-radius: 5px;
+    border-left: 4px solid #4caf50;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.shrk-me-code-snippet pre {
+    margin: 0;
+    background: none;
+    border: none;
+}
+
+.shrk-me-copy-btn {
+    background: #4caf50;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+.shrk-me-copy-btn:hover {
+    background: #005a87;
+}
+
+.shrk-me-settings-sections h3 {
+    margin-top: 15px;
+    color: #0073aa;
 }

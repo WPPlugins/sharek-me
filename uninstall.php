@@ -5,6 +5,9 @@ if (!defined('WP_UNINSTALL_PLUGIN')) {
 
 // Delete stored options.
 
+delete_option( 'shrk_me_activation_time' );
+delete_option( 'shrk_me_last_notice_time' );
+
 delete_option( 'shrk_me_platforms_enabled' );
 delete_option( 'shrk_me_posttype' );
 

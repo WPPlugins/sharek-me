@@ -26,8 +26,21 @@ add_settings_field(
 			'facebook-messenger' => __( 'Facebook Messenger', 'sharek-me' ),
 			'viber'				 => __( 'Viber', 'sharek-me' ),
 			'flipboard'			 => __( 'Flipboard', 'sharek-me' ),
+			'clone'			 => __( 'Copy Link', 'sharek-me' ),
 
 		)
+	)
+);
+
+add_settings_field( 
+	'shrk-me-shortcode', 
+	__( 'Enable Shortcode?', 'sharek-me' ), 
+	array( $this, 'shrk_me_markup_shortcode_field_callback' ), 
+	'shrk-me-general-settings-page', 
+	'shrk_me_general_section',
+	array(
+		'name' 	=> 'shrk_me_shortcode',
+		'value' => get_option( 'shrk_me_shortcode' ),
 	)
 );
 
