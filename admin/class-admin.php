@@ -1,5 +1,4 @@
 <?php
-
 class Shrk_Me_Admin {
     public function shrk_me_init() {
         // Register menu for the panel.
@@ -48,52 +47,58 @@ class Shrk_Me_Admin {
 		);
     }
 
-    public function shrk_me_enqueue_admin_assets($hook_suffix) {
-        // Verify that files are only loaded on the plugin page.
-		if (in_array($hook_suffix, ['toplevel_page_sharek-me', 'sharek-me_page_sharek-me-instructions'])) {
-            // Load admin CSS files.
-            
-            wp_enqueue_style(
-                'shrk-me-admin-fontawesome', // ID
-                SHRKME_URL . 'admin/assets/css/fontawesome/all.min.css', // file path
-                [],
-                SHRKME_VERSION // plugin version
-            );
+    public function shrk_me_enqueue_admin_assets() {
+        
+		// Verify that files are only loaded on the plugin page.
+		global $pagenow;
+		if ($pagenow === 'admin.php' && isset($_GET['page'])) {
+			$current_page = sanitize_text_field($_GET['page']);
+			$allowed_pages = ['sharek-me', 'sharek-me-instructions'];
+			if (in_array($current_page, $allowed_pages)) {
+				// Load admin CSS files.
+				
+				wp_enqueue_style(
+					'shrk-me-admin-fontawesome', // ID
+					SHRKME_URL . 'admin/assets/css/fontawesome/all.min.css', // file path
+					[],
+					SHRKME_VERSION // plugin version
+				);
 
-            wp_enqueue_style(
-                'shrk-me-admin-spectrum', // ID
-                SHRKME_URL . 'admin/assets/css/spectrum.min.css', // file path
-                [],
-                SHRKME_VERSION // plugin version
-            );
+				wp_enqueue_style(
+					'shrk-me-admin-spectrum', // ID
+					SHRKME_URL . 'admin/assets/css/spectrum.min.css', // file path
+					[],
+					SHRKME_VERSION // plugin version
+				);
 
-            wp_enqueue_style(
-                'shrk-me-admin-style', // ID
-                SHRKME_URL . 'admin/assets/css/admin-style.css', // file path
-                [],
-                SHRKME_VERSION // plugin version
-            );
-            
-            // load JS.
+				wp_enqueue_style(
+					'shrk-me-admin-style', // ID
+					SHRKME_URL . 'admin/assets/css/admin-style.css', // file path
+					[],
+					SHRKME_VERSION // plugin version
+				);
+				
+				// load JS.
 
-            wp_enqueue_script(
-                'shrk-me-admin-spectrum', // ID
-                SHRKME_URL . 'admin/assets/js/spectrum.min.js', // file path
-                ['jquery'], // dependencies
-                SHRKME_VERSION, // plugin version
-                true // load in the footer?
-            );            
+				wp_enqueue_script(
+					'shrk-me-admin-spectrum', // ID
+					SHRKME_URL . 'admin/assets/js/spectrum.min.js', // file path
+					['jquery'], // dependencies
+					SHRKME_VERSION, // plugin version
+					true // load in the footer?
+				);            
 
-			wp_enqueue_script( 'jquery-ui-sortable' );
-            wp_enqueue_script(
-                'shrk-me-admin-script', // ID
-                SHRKME_URL . 'admin/assets/js/admin-script.js', // file path
-                ['jquery', 'jquery-ui-sortable'], // dependencies
-                SHRKME_VERSION, // plugin version
-                true // load in the footer?
-            );
+				wp_enqueue_script( 'jquery-ui-sortable' );
+				wp_enqueue_script(
+					'shrk-me-admin-script', // ID
+					SHRKME_URL . 'admin/assets/js/admin-script.js', // file path
+					['jquery', 'jquery-ui-sortable'], // dependencies
+					SHRKME_VERSION, // plugin version
+					true // load in the footer?
+				);
 
-        }
+			}
+		}
     } 
 
 	public function shrk_me_sanitize_array( $input ) {

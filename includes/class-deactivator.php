@@ -7,6 +7,9 @@ class Shrk_Me_Deactivator {
         if (get_option('shrk_me_activation_time')) {
             delete_option( 'shrk_me_activation_time' );
         }
+        if (get_option('shrk_me_last_notice_time')) {
+            delete_option( 'shrk_me_last_notice_time' );
+        }
         
     }
 }

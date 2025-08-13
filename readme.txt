@@ -1,10 +1,10 @@
 === Sharek Me ===
 Contributors: mokhtarbsaid
-Tags: share posts, social media, shortcode, مشاركة
+Tags: share posts, social media, shortcode, share
 Requires at least: 5.8
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 2.0.0
+Stable tag: 2.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,7 +14,7 @@ Easy social media sharing for WordPress, with customizable buttons for platforms
 
 Sharek Me – Social Media Sharing Plugin
 
-* Sharek Me is a powerful WordPress plugin designed to enhance user engagement by allowing seamless social media sharing of your posts and pages. This plugin offers an easy-to-use, customizable interface for displaying sharing buttons across various social platforms: Facebook, Twitter(X), LinkedIn, Pinterest, WhatsApp, Telegram, Reddit, Facebook Messenger, Viber, Flipboard.
+* Sharek Me is a powerful WordPress plugin designed to enhance user engagement by allowing seamless social media sharing of your posts and pages. This plugin offers an easy-to-use, customizable interface for displaying sharing buttons across various social platforms: Facebook, Twitter(X), LinkedIn, Pinterest, WhatsApp, Telegram, Reddit, Facebook Messenger, Viber, Flipboard, and you can also copy the link.
 
 * With flexible settings, you can control which social networks are displayed, adjust button styles and placement, and choose from various design options to match your site’s branding. Whether you prefer simple, clean buttons or a dynamic sharing experience with animations, Sharek Me provides the tools to enhance your content’s reach.
 
@@ -73,6 +73,9 @@ This plugin does not directly communicate with these external services. It simpl
 * Add a custom icon to the admin menu for easy identification.
 * Apply various technical improvements and bug fixes.
 
+= 2.1.0 =
+* simple fixes
+
 == Screenshots ==
 1. General settings view screenshot-1.jpg
 2. Style settings view screenshot-2.jpg
@@ -87,10 +90,10 @@ For any issues or feature requests, please create topic in the [forum](https://w
 Sharek Me is a WordPress plugin that adds social media sharing buttons to your posts and pages.
 
 = Which social platforms are supported? =
-It supports Facebook, Twitter, LinkedIn, Pinterest, WhatsApp, and more.
+It supports Facebook, Twitter(X), LinkedIn, Pinterest, WhatsApp, Telegram, Reddit, Facebook Messenger, Viber, Flipboard, Copy link
 
 = Can I customize the button design? =
-Yes, you can customize the design, colors, animations, and placement of the buttons.
+Yes, you can customize the design, colors, animations, order, and placement of the buttons.
 
 = How do I enable or disable platforms? =
 You can enable or disable platforms through the plugin’s "General Settings" page.

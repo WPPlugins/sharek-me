@@ -3,9 +3,9 @@ msgstr ""
 "Project-Id-Version: Sharek Me\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-28 20:43+0000\n"
-"PO-Revision-Date: 2025-03-19 08:35+0000\n"
+"PO-Revision-Date: 2025-03-19 10:41+0000\n"
 "Last-Translator: Mokhtar Bensaid\n"
-"Language-Team: Arabic\n"
+"Language-Team: العربية\n"
 "Language: ar\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100 >= 3 "
 "&& n%100<=10 ? 3 : n%100 >= 11 && n%100<=99 ? 4 : 5;\n"
@@ -28,7 +28,7 @@ msgstr "2- إعدادات النمط"
 msgid "3. Advanced Settings"
 msgstr "3- الإعدادات المتقدمة"
 
-#: admin/class-admin.php:143
+#: admin/class-admin.php:149
 msgid "Advance Settings"
 msgstr "الإعدادات المتقدمة"
 
@@ -68,7 +68,7 @@ msgstr "تصميم الزر"
 msgid "Buttons Placement"
 msgstr "مكان الزر"
 
-#: admin/class-admin.php:181
+#: admin/class-admin.php:187
 msgid "control your share icons you want to show"
 msgstr "تحكم في أزرار المشاركة التي تريد إظهارها"
 
@@ -93,17 +93,20 @@ msgstr ""
 "خصّص مظهر أزرار المشاركة. يمكنك تغيير أشكال الأزرار وألوانها وموقعها (عائمة "
 "أو مضمنة)."
 
-#: admin/class-admin.php:184
+#: admin/class-admin.php:190
 msgid "customize your share icons using these style settings"
 msgstr "قم بتخصيص أزرار المشاركة الخاصة بك باستخدام إعدادات النمط هذه"
 
 #. Description of the plugin
+#| msgid ""
+#| "Easy social media sharing for WordPress, with customizable buttons for "
+#| "platforms like Facebook, Twitter, and LinkedIn and more."
 msgid ""
 "Easy social media sharing for WordPress, with customizable buttons for "
-"platforms like Facebook, Twitter, and LinkedIn and more."
+"platforms like Facebook, Twitter(X), and LinkedIn and more."
 msgstr ""
 "شارك بسهولة محتواك على وسائل التواصل الاجتماعي، مع أزرار قابلة للتخصيص "
-"للمنصات مثل Facebook وTwitter وLinkedIn والمزيد."
+"للمنصات مثل Facebook وTwitter(X) وLinkedIn والمزيد."
 
 #: admin/partials/settings/general/general-settings.php:49
 msgid "Enable in Post Types"
@@ -141,7 +144,7 @@ msgstr "عائمة يسارا"
 msgid "Floating Right"
 msgstr "عائمة يمينا"
 
-#: admin/class-admin.php:129 admin/partials/admin-settings-display.php:31
+#: admin/class-admin.php:135 admin/partials/admin-settings-display.php:31
 msgid "General Settings"
 msgstr "الإعدادات العامة"
 
@@ -163,7 +166,7 @@ msgstr "https://wordpress.org/plugins/sharek-me/"
 
 #. %s is the a link
 #: admin/partials/admin-instructions-display.php:47
-#, fuzzy, php-format
+#, php-format
 #| msgid ""
 #| "If you have any questions or need assistance, feel free to visit our <a "
 #| "href=\"%s\" target=\"_blank\">support page</a>."
@@ -171,7 +174,7 @@ msgid ""
 "If you have any questions or need assistance, feel free to leave it in <a "
 "href=\"%s\" target=\"_blank\">support page</a>."
 msgstr ""
-"إذا كان لديك أي أسئلة أو تحتاج إلى مساعدة، فلا تتردد في زيارة <a href=\"%s\" "
+"إذا كان لديك أي أسئلة أو تحتاج إلى مساعدة، يمكنك تركه في <a href=\"%s\" "
 "target=\"_blank\">صفحة الدعم</a> الخاصة بالاضافة."
 
 #. %s is the a link
@@ -206,7 +209,7 @@ msgstr "عرض الهاتف"
 msgid "Mokhtar Bensaid"
 msgstr "مختار بن سعيد"
 
-#: admin/class-admin.php:187
+#: admin/class-admin.php:193
 msgid "more advanced settings of your share icons"
 msgstr "إعدادات أكثر تقدمًا لأيقونات المشاركة الخاصة بك"
 
@@ -251,7 +254,7 @@ msgid "Rate my Plugin"
 msgstr "قم بتقييم الإضافة"
 
 #. %s is the a link
-#: admin/class-admin.php:249
+#: admin/class-admin.php:255
 #, php-format
 msgid "Read more how to fire  <a href=\"%s\" target=\"_blank\">Shortcode</a>."
 msgstr ""
@@ -301,10 +304,9 @@ msgid "Sharek Me"
 msgstr "شاركني"
 
 #: admin/partials/settings/style/style-settings.php:126
-#, fuzzy
 #| msgid "Show More Button After"
 msgid "Show \"More\" Button After"
-msgstr "أظهر زر \"المزيد\" "
+msgstr "أظهر زر \"المزيد\" بعد"
 
 #: admin/partials/admin-instructions-display.php:20
 msgid ""
@@ -322,7 +324,7 @@ msgstr "المسافة بين الأزرار"
 msgid "Square Buttons"
 msgstr "أزرار مربعة"
 
-#: admin/class-admin.php:136 admin/partials/admin-settings-display.php:35
+#: admin/class-admin.php:142 admin/partials/admin-settings-display.php:35
 msgid "Style Settings"
 msgstr "إعدادات النمط"
 
@@ -363,7 +365,7 @@ msgstr "واتس أب"
 msgid "Wobble Animation"
 msgstr "حركة متذبذبة"
 
-#: admin/class-admin.php:242
+#: admin/class-admin.php:248
 msgid "Yes"
 msgstr "نعم"
 
@@ -383,7 +385,7 @@ msgstr ""
 "بإمكانك عرض أزرار المشاركة بسهولة في أي مكان على موقع الويب الخاص بك "
 "باستخدام الرمز القصير التالي:"
 
-#: admin/class-admin.php:344
+#: admin/class-admin.php:350
 msgid "You dont enabled any of social media platform form General Section"
 msgstr "لم تقم بتمكين أي من منصات الوسائط الاجتماعية من القسم العام"
 

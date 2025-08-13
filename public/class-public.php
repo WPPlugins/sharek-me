@@ -1,5 +1,4 @@
 <?php
-
 class Shrk_Me_Public {
 
     public $platforms = [

@@ -2,8 +2,8 @@
 /**
  * Plugin Name: Sharek Me
  * Plugin URI:  https://wordpress.org/plugins/sharek-me/
- * Description: Easy social media sharing for WordPress, with customizable buttons for platforms like Facebook, Twitter, and LinkedIn and more.
- * Version:     2.0.0
+ * Description: Easy social media sharing for WordPress, with customizable buttons for platforms like Facebook, Twitter(X), and LinkedIn and more.
+ * Version:     2.1.0
  * Author:      Mokhtar Bensaid
  * Author URI:  https://mokhtarbensaid.com
  * License:     GPL-2.0+
@@ -15,7 +15,7 @@
 defined('ABSPATH') || exit;
 
 // Definition of plugin constants.
-define('SHRKME_VERSION', '2.0.0');
+define('SHRKME_VERSION', '2.1.0');
 define('SHRKME_PATH', plugin_dir_path(__FILE__));
 define('SHRKME_URL', plugin_dir_url(__FILE__));
 

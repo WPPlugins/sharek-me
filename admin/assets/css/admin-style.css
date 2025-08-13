@@ -408,7 +408,10 @@ input:checked + .slider:before {
     align-items: center;
     gap: 5px;
 }
-
+body.rtl .shrk-me-code-snippet {
+    border-right: 4px solid #4caf50;
+    border-left: none;
+}
 .shrk-me-code-snippet pre {
     margin: 0;
     background: none;

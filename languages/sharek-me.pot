@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Sharek Me\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-19 08:25+0000\n"
+"POT-Creation-Date: 2025-03-19 10:40+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: \n"
@@ -28,7 +28,7 @@ msgstr ""
 msgid "3. Advanced Settings"
 msgstr ""
 
-#: admin/class-admin.php:143
+#: admin/class-admin.php:149
 msgid "Advance Settings"
 msgstr ""
 
@@ -68,7 +68,7 @@ msgstr ""
 msgid "Buttons Placement"
 msgstr ""
 
-#: admin/class-admin.php:181
+#: admin/class-admin.php:187
 msgid "control your share icons you want to show"
 msgstr ""
 
@@ -91,14 +91,14 @@ msgid ""
 "shapes, colors, and placement (floating or inline)."
 msgstr ""
 
-#: admin/class-admin.php:184
+#: admin/class-admin.php:190
 msgid "customize your share icons using these style settings"
 msgstr ""
 
 #. Description of the plugin
 msgid ""
 "Easy social media sharing for WordPress, with customizable buttons for "
-"platforms like Facebook, Twitter, and LinkedIn and more."
+"platforms like Facebook, Twitter(X), and LinkedIn and more."
 msgstr ""
 
 #: admin/partials/settings/general/general-settings.php:49
@@ -137,7 +137,7 @@ msgstr ""
 msgid "Floating Right"
 msgstr ""
 
-#: admin/class-admin.php:129 admin/partials/admin-settings-display.php:31
+#: admin/class-admin.php:135 admin/partials/admin-settings-display.php:31
 msgid "General Settings"
 msgstr ""
 
@@ -195,7 +195,7 @@ msgstr ""
 msgid "Mokhtar Bensaid"
 msgstr ""
 
-#: admin/class-admin.php:187
+#: admin/class-admin.php:193
 msgid "more advanced settings of your share icons"
 msgstr ""
 
@@ -240,7 +240,7 @@ msgid "Rate my Plugin"
 msgstr ""
 
 #. %s is the a link
-#: admin/class-admin.php:249
+#: admin/class-admin.php:255
 #, php-format
 msgid "Read more how to fire  <a href=\"%s\" target=\"_blank\">Shortcode</a>."
 msgstr ""
@@ -303,7 +303,7 @@ msgstr ""
 msgid "Square Buttons"
 msgstr ""
 
-#: admin/class-admin.php:136 admin/partials/admin-settings-display.php:35
+#: admin/class-admin.php:142 admin/partials/admin-settings-display.php:35
 msgid "Style Settings"
 msgstr ""
 
@@ -342,7 +342,7 @@ msgstr ""
 msgid "Wobble Animation"
 msgstr ""
 
-#: admin/class-admin.php:242
+#: admin/class-admin.php:248
 msgid "Yes"
 msgstr ""
 
@@ -358,7 +358,7 @@ msgid ""
 "the following shortcode:"
 msgstr ""
 
-#: admin/class-admin.php:344
+#: admin/class-admin.php:350
 msgid "You dont enabled any of social media platform form General Section"
 msgstr ""
 

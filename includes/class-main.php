@@ -1,5 +1,4 @@
 <?php
-
 class Shrk_Me_Main {
 
     public function shrk_me_run() {

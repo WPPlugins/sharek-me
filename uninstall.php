@@ -1,10 +1,8 @@
 <?php
-if (!defined('WP_UNINSTALL_PLUGIN')) {
-    exit;
-}
+// If accessed directly, deny access.
+defined('ABSPATH') || exit;
 
 // Delete stored options.
-
 delete_option( 'shrk_me_activation_time' );
 delete_option( 'shrk_me_last_notice_time' );
 
