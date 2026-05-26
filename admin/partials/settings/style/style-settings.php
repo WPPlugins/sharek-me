@@ -6,14 +6,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 
 add_settings_field( 
-	'sharek-me-button-design', 
+	'sharewave-button-design', 
 	__( 'Buttons Design', 'sharek-me' ), 
-	array( $this, 'shrk_me_markup_button_design_callback' ), 
-	'shrk-me-style-settings-page', 
-	'shrk_me_style_section',
+	array( $this, 'sharewave_markup_button_design_callback' ), 
+	'shrk-wv-style-settings-page', 
+	'sharewave_style_section',
 	array(
-		'name' => 'shrk_me_button_design',
-		'value' => get_option( 'shrk_me_button_design', 'radio-button' ),
+		'name' => 'sharewave_button_design',
+		'value' => get_option( 'sharewave_button_design', 'radio-button' ),
 		'options' => array(
 			'radio-button' => __( 'Radio Buttons', 'sharek-me' ),
 			'rounded-button' => __( 'Rounded Buttons', 'sharek-me' ),
@@ -23,14 +23,14 @@ add_settings_field(
 );	
 
 add_settings_field( 
-	'shrk-me-button-placement', 
+	'shrk-wv-button-placement', 
 	__( 'Buttons Placement', 'sharek-me' ), 
-	array( $this, 'shrk_me_markup_button_placement_callback' ), 
-	'shrk-me-style-settings-page', 
-	'shrk_me_style_section',
+	array( $this, 'sharewave_markup_button_placement_callback' ), 
+	'shrk-wv-style-settings-page', 
+	'sharewave_style_section',
 	array(
-		'name' => 'shrk_me_button_placement',
-		'value' => get_option( 'shrk_me_button_placement', 'after-content' ),
+		'name' => 'sharewave_button_placement',
+		'value' => get_option( 'sharewave_button_placement', 'after-content' ),
 		'options' => array(
 			'after-content' => __( 'After Content', 'sharek-me' ),
 			'floating-right' => __( 'Floating Right', 'sharek-me' ),
@@ -40,14 +40,14 @@ add_settings_field(
 );	
 
 add_settings_field( 
-	'shrk-me-mobile-view', 
+	'shrk-wv-mobile-view', 
 	__( 'Mobile View', 'sharek-me' ), 
-	array( $this, 'shrk_me_markup_mobile_view_callback' ), 
-	'shrk-me-style-settings-page', 
-	'shrk_me_style_section',
+	array( $this, 'sharewave_markup_mobile_view_callback' ), 
+	'shrk-wv-style-settings-page', 
+	'sharewave_style_section',
 	array(
-		'name' => 'shrk_me_mobile_view',
-		'value' => get_option( 'shrk_me_mobile_view', 'normal-view' ),
+		'name' => 'sharewave_mobile_view',
+		'value' => get_option( 'sharewave_mobile_view', 'normal-view' ),
 		'options' => array(
 			'normal-view' => __( 'Normal view', 'sharek-me' ),
 			'bottom-bar' => __( 'Bottom bar', 'sharek-me' ),
@@ -56,14 +56,14 @@ add_settings_field(
 );
 
 add_settings_field( 
-	'shrk-me-button-color', 
+	'shrk-wv-button-color', 
 	__( 'Buttons Color', 'sharek-me' ), 
-	array( $this, 'shrk_me_markup_button_color_callback' ), 
-	'shrk-me-style-settings-page', 
-	'shrk_me_style_section',
+	array( $this, 'sharewave_markup_button_color_callback' ), 
+	'shrk-wv-style-settings-page', 
+	'sharewave_style_section',
 	array(
-		'name' => 'shrk_me_button_color',
-		'value' => get_option( 'shrk_me_button_color', 'color-original' ),
+		'name' => 'sharewave_button_color',
+		'value' => get_option( 'sharewave_button_color', 'color-original' ),
 		'options' => array(
 			'color-original' => __( 'Original Color', 'sharek-me' ),
 			'color-custom' => __( 'Custom Color', 'sharek-me' )
@@ -72,22 +72,22 @@ add_settings_field(
 );
 
 add_settings_field( 
-	'shrk-me-button-custom-color', 
+	'shrk-wv-button-custom-color', 
 	__( 'Buttons Custom Color', 'sharek-me' ), 
-	array( $this, 'shrk_me_markup_button_custom_color_callback' ), 
-	'shrk-me-style-settings-page', 
-	'shrk_me_style_section'
+	array( $this, 'sharewave_markup_button_custom_color_callback' ), 
+	'shrk-wv-style-settings-page', 
+	'sharewave_style_section'
 );
 
 add_settings_field( 
-	'shrk-me-button-animation', 
+	'shrk-wv-button-animation', 
 	__( 'Buttons Animation', 'sharek-me' ), 
-	array( $this, 'shrk_me_markup_button_animation_callback' ), 
-	'shrk-me-style-settings-page', 
-	'shrk_me_style_section',
+	array( $this, 'sharewave_markup_button_animation_callback' ), 
+	'shrk-wv-style-settings-page', 
+	'sharewave_style_section',
 	array(
-		'name' => 'shrk_me_button_animation',
-		'value' => get_option( 'shrk_me_button_animation', 'no-animation' ),
+		'name' => 'sharewave_button_animation',
+		'value' => get_option( 'sharewave_button_animation', 'no-animation' ),
 		'options' => array(
 			'no-animation'		=> __( 'No Animation', 'sharek-me' ),
 			'pulse-animation'		=> __( 'Pulse Animation', 'sharek-me' ),
@@ -104,25 +104,25 @@ add_settings_field(
 );
 
 add_settings_field( 
-	'shrk-me-button-custom-color', 
+	'shrk-wv-button-custom-color', 
 	__( 'Custom Color', 'sharek-me' ), 
-	array( $this, 'shrk_me_markup_button_custom_color_callback' ), 
-	'shrk-me-style-settings-page', 
-	'shrk_me_style_section'
+	array( $this, 'sharewave_markup_button_custom_color_callback' ), 
+	'shrk-wv-style-settings-page', 
+	'sharewave_style_section'
 );
 
 add_settings_field( 
-	'shrk-me-space-between-button', 
+	'shrk-wv-space-between-button', 
 	__( 'Space Between Buttons', 'sharek-me' ), 
-	array( $this, 'shrk_me_markup_space_between_button_callback' ), 
-	'shrk-me-style-settings-page', 
-	'shrk_me_style_section'
+	array( $this, 'sharewave_markup_space_between_button_callback' ), 
+	'shrk-wv-style-settings-page', 
+	'sharewave_style_section'
 );
 
 add_settings_field( 
-	'shrk-me-more-button-after', 
+	'shrk-wv-more-button-after', 
 	__( 'Show "More" Button After', 'sharek-me' ), 
-	array( $this, 'shrk_me_markup_show_more_button_after_callback' ), 
-	'shrk-me-style-settings-page', 
-	'shrk_me_style_section'
+	array( $this, 'sharewave_markup_show_more_button_after_callback' ), 
+	'shrk-wv-style-settings-page', 
+	'sharewave_style_section'
 );

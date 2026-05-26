@@ -1,14 +1,17 @@
 document.addEventListener("DOMContentLoaded", function () {
-  const moreButton = document.querySelector(".shrk_me-buttons .more-button");
-  const moreIcons = document.querySelector(".shrk_me-buttons .more-icons");
+  const moreButton = document.querySelector(".shr_wv-buttons .more-button");
+  const moreIcons  = document.querySelector(".shr_wv-buttons .more-icons");
+
+  const pathPlus  = "M19 11h-6V5h-2v6H5v2h6v6h2v-6h6z";
+  const pathMinus = "M19 13H5v-2h14v2z";
 
   if (moreButton) {
     moreButton.addEventListener("click", function () {
       moreIcons.classList.toggle("show");
-      if (moreIcons.classList.contains("show")) {
-        moreButton.innerHTML = '<i class="fa-solid fa-minus"></i>';
-      } else {
-        moreButton.innerHTML = '<i class="fa-solid fa-plus"></i>';
+      const isOpen = moreIcons.classList.contains("show");
+      const path = moreButton.querySelector("svg path");
+      if (path) {
+        path.setAttribute("d", isOpen ? pathMinus : pathPlus);
       }
     });
   }
@@ -17,7 +20,7 @@ document.addEventListener("DOMContentLoaded", function () {
 jQuery(document).ready(function ($) {
   ("use strict");
 
-  $("#shrk_me_button_clone").on("click", function (e) {
+  $("#sharewave_button_clone").on("click", function (e) {
     e.preventDefault();
     let url = $(this).attr("data-url");
 
@@ -26,10 +29,10 @@ jQuery(document).ready(function ($) {
     $tempInput.val(url).select();
     document.execCommand("copy");
     $tempInput.remove();
-    
-    $(this).find("i").css("color", "#4caf50");
+
+    $(this).find("svg").css("fill", "#4caf50");
     setTimeout(() => {
-      $(this).find("i").css("color", "");
+      $(this).find("svg").css("fill", "");
     }, 1000);
 
   });

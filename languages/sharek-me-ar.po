@@ -3,9 +3,9 @@ msgstr ""
 "Project-Id-Version: Sharek Me\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-28 20:43+0000\n"
-"PO-Revision-Date: 2025-03-19 10:41+0000\n"
+"PO-Revision-Date: 2026-05-26 10:22+0000\n"
 "Last-Translator: Mokhtar Bensaid\n"
-"Language-Team: العربية\n"
+"Language-Team: Arabic\n"
 "Language: ar\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100 >= 3 "
 "&& n%100<=10 ? 3 : n%100 >= 11 && n%100<=99 ? 4 : 5;\n"
@@ -16,19 +16,35 @@ msgstr ""
 "X-Loco-Version: 2.7.1; wp-6.7.2\n"
 "X-Domain: sharek-me"
 
-#: admin/partials/admin-instructions-display.php:28
+#: admin/partials/admin-instructions-display.php:27
 msgid "1. General Settings"
 msgstr "1- الإعدادات العامة"
 
-#: admin/partials/admin-instructions-display.php:32
+#: admin/partials/admin-instructions-display.php:31
 msgid "2. Style Settings"
 msgstr "2- إعدادات النمط"
 
-#: admin/partials/admin-instructions-display.php:35
+#: admin/partials/admin-instructions-display.php:34
 msgid "3. Advanced Settings"
 msgstr "3- الإعدادات المتقدمة"
 
-#: admin/class-admin.php:149
+#: admin/partials/admin-instructions-display.php:66
+msgid "A curated collection of beautiful Arabic fonts for your WordPress site."
+msgstr "مجموعة مختارة من الخطوط العربية الجميلة لموقعك على ووردبريس."
+
+#: admin/partials/admin-instructions-display.php:70
+msgid ""
+"Adds Arabic state/province options to WooCommerce checkout for Arab "
+"countries."
+msgstr ""
+"يضيف خيارات الولاية/المحافظة/المنطقة العربية إلى صفحة الدفع في WooCommerce "
+"للدول العربية."
+
+#: admin/partials/admin-instructions-display.php:74
+msgid "Adds Saudi Riyal currency support to WooCommerce."
+msgstr "يضيف دعم عملة الريال السعودي إلى ووكومرس."
+
+#: admin/class-admin.php:92
 msgid "Advance Settings"
 msgstr "الإعدادات المتقدمة"
 
@@ -36,56 +52,60 @@ msgstr "الإعدادات المتقدمة"
 msgid "Advanced Settings"
 msgstr "الإعدادات المتقدمة"
 
-#: admin/partials/settings/style/style-settings.php:37
+#: admin/partials/settings/style/style-settings.php:35
 msgid "After Content"
 msgstr "بعد المحتوى"
 
-#: admin/partials/settings/style/style-settings.php:55
+#: admin/partials/settings/style/style-settings.php:53
 msgid "Bottom bar"
 msgstr "عمود سفلي"
 
-#: admin/partials/settings/style/style-settings.php:97
+#: admin/partials/settings/style/style-settings.php:95
 msgid "Bounce Animation"
 msgstr "تحريك مرتد"
 
-#: admin/partials/settings/style/style-settings.php:86
+#: admin/partials/settings/style/style-settings.php:84
 msgid "Buttons Animation"
 msgstr "حركة الأزرار"
 
-#: admin/partials/settings/style/style-settings.php:62
+#: admin/partials/settings/style/style-settings.php:60
 msgid "Buttons Color"
 msgstr "لون الازرار"
 
-#: admin/partials/settings/style/style-settings.php:78
+#: admin/partials/settings/style/style-settings.php:76
 msgid "Buttons Custom Color"
 msgstr "اللون المخصص للزر"
 
-#: admin/partials/settings/style/style-settings.php:12
+#: admin/partials/settings/style/style-settings.php:10
 msgid "Buttons Design"
 msgstr "تصميم الزر"
 
-#: admin/partials/settings/style/style-settings.php:29
+#: admin/partials/settings/style/style-settings.php:27
 msgid "Buttons Placement"
 msgstr "مكان الزر"
 
-#: admin/class-admin.php:187
+#: admin/partials/admin-instructions-display.php:57
+msgid "Check out my other WordPress plugins:"
+msgstr "اطلع على إضافات ووردبريس الأخرى التي أقدمها:"
+
+#: admin/class-admin.php:108
 msgid "control your share icons you want to show"
 msgstr "تحكم في أزرار المشاركة التي تريد إظهارها"
 
-#: admin/partials/settings/general/general-settings.php:29
+#: admin/partials/settings/general/general-settings.php:27
 msgid "Copy Link"
 msgstr "نسخ الرابط"
 
-#: admin/partials/settings/style/style-settings.php:71
-#: admin/partials/settings/style/style-settings.php:110
+#: admin/partials/settings/style/style-settings.php:69
+#: admin/partials/settings/style/style-settings.php:108
 msgid "Custom Color"
 msgstr "لون مخصص"
 
-#: admin/partials/settings/advanced/advanced-settings.php:26
+#: admin/partials/settings/advanced/advanced-settings.php:24
 msgid "Custom CSS"
 msgstr "CSS مخصص"
 
-#: admin/partials/admin-instructions-display.php:33
+#: admin/partials/admin-instructions-display.php:32
 msgid ""
 "Customize the appearance of the sharing buttons. You can change the button "
 "shapes, colors, and placement (floating or inline)."
@@ -93,66 +113,73 @@ msgstr ""
 "خصّص مظهر أزرار المشاركة. يمكنك تغيير أشكال الأزرار وألوانها وموقعها (عائمة "
 "أو مضمنة)."
 
-#: admin/class-admin.php:190
+#: admin/class-admin.php:111
 msgid "customize your share icons using these style settings"
 msgstr "قم بتخصيص أزرار المشاركة الخاصة بك باستخدام إعدادات النمط هذه"
 
-#. Description of the plugin
-#| msgid ""
-#| "Easy social media sharing for WordPress, with customizable buttons for "
-#| "platforms like Facebook, Twitter, and LinkedIn and more."
-msgid ""
-"Easy social media sharing for WordPress, with customizable buttons for "
-"platforms like Facebook, Twitter(X), and LinkedIn and more."
-msgstr ""
-"شارك بسهولة محتواك على وسائل التواصل الاجتماعي، مع أزرار قابلة للتخصيص "
-"للمنصات مثل Facebook وTwitter(X) وLinkedIn والمزيد."
+#: admin/partials/admin-instructions-display.php:69
+msgid "Daleel - Arabic States for WooCommerce"
+msgstr "دليل - المدن العربية لـ WooCommerce"
 
-#: admin/partials/settings/general/general-settings.php:49
+#: admin/partials/settings/general/general-settings.php:47
 msgid "Enable in Post Types"
 msgstr "تفعيل في أنواع المقالات"
 
-#: admin/partials/settings/general/general-settings.php:37
+#: admin/partials/settings/general/general-settings.php:35
 msgid "Enable Shortcode?"
 msgstr "تفعيل الرمز القصير؟"
 
-#: admin/partials/settings/general/general-settings.php:19
+#: admin/partials/settings/general/general-settings.php:17
 msgid "Facebook"
 msgstr "فيسبوك"
 
-#: admin/partials/settings/general/general-settings.php:26
+#: admin/partials/settings/general/general-settings.php:24
 msgid "Facebook Messenger"
 msgstr "فيسبوك ماسنجر"
 
-#: admin/partials/settings/style/style-settings.php:103
+#: admin/partials/settings/style/style-settings.php:101
 msgid "Fade In and Out"
 msgstr "التلاشي والاختفاء"
 
-#: admin/partials/settings/style/style-settings.php:100
+#: admin/partials/settings/style/style-settings.php:98
 msgid "Flip Animation"
 msgstr "تحريك مقلوب"
 
-#: admin/partials/settings/general/general-settings.php:28
+#: admin/partials/settings/general/general-settings.php:26
 msgid "Flipboard"
 msgstr "فليبورد"
 
-#: admin/partials/settings/style/style-settings.php:39
+#: admin/partials/settings/style/style-settings.php:37
 msgid "Floating Left"
-msgstr "عائمة يسارا"
+msgstr "عائم إلى اليسار"
 
-#: admin/partials/settings/style/style-settings.php:38
+#: admin/partials/settings/style/style-settings.php:36
 msgid "Floating Right"
-msgstr "عائمة يمينا"
+msgstr "عائم إلى اليمين"
 
-#: admin/class-admin.php:135 admin/partials/admin-settings-display.php:31
+#. %1$s is the contact page link, %2$s is the support forum link
+#: admin/partials/admin-instructions-display.php:46
+#, php-format
+msgid ""
+"For support or to report an issue, you can reach me through the <a "
+"href=\"%1$s\" style=\"color: #F77F00; font-weight: 700;\" target=\"_blank\">"
+"contact page</a> or create a topic in the <a href=\"%2$s\" style=\"color: "
+"#F77F00; font-weight: 700;\" target=\"_blank\">support forum</a>."
+msgstr ""
+"للحصول على الدعم أو الإبلاغ عن مشكلة، يمكنك التواصل معي عبر <a href=\"%1$s\" "
+"style=\"color: #F77F00; font-weight: 700;\" target=\"_blank\">صفحة تواصل "
+"معي</a> أو أنشئ موضوعًا في <a href=\"%2$s\" style=\"color: #F77F00; font-"
+"weight: 700;\" target=\"_blank\">support forum</a>."
+
+#: admin/class-admin.php:90 admin/partials/admin-settings-display.php:31
 msgid "General Settings"
 msgstr "الإعدادات العامة"
 
-#: admin/partials/settings/style/style-settings.php:102
+#: admin/partials/settings/style/style-settings.php:100
 msgid "Heartbeat Animation"
 msgstr "حركة نبض"
 
-#: admin/partials/admin-instructions-display.php:12
+#: admin/partials/admin-instructions-display.php:11
 msgid "How to Use Shortcodes"
 msgstr "كيف تستخدم الرمز القصير"
 
@@ -165,31 +192,18 @@ msgid "https://wordpress.org/plugins/sharek-me/"
 msgstr "https://wordpress.org/plugins/sharek-me/"
 
 #. %s is the a link
-#: admin/partials/admin-instructions-display.php:47
-#, php-format
-#| msgid ""
-#| "If you have any questions or need assistance, feel free to visit our <a "
-#| "href=\"%s\" target=\"_blank\">support page</a>."
-msgid ""
-"If you have any questions or need assistance, feel free to leave it in <a "
-"href=\"%s\" target=\"_blank\">support page</a>."
-msgstr ""
-"إذا كان لديك أي أسئلة أو تحتاج إلى مساعدة، يمكنك تركه في <a href=\"%s\" "
-"target=\"_blank\">صفحة الدعم</a> الخاصة بالاضافة."
-
-#. %s is the a link
-#: admin/partials/admin-instructions-display.php:64
+#: admin/partials/admin-instructions-display.php:86
 #, php-format
 msgid ""
-"If you love the plugin <strong>Sharek Me</strong>, please leave a <a "
-"href=\"%s\" target=\"_blank\">positive review</a> to help me improve. Thank "
-"you!"
+"If you love the plugin <strong>ShareWave</strong>, please leave a <a "
+"href=\"%s\" style=\"color: #F77F00; font-weight: 700;\" target=\"_blank\">"
+"positive review</a> to help me improve. Thank you!"
 msgstr ""
-"إذا أعجبتك الإضافة <strong>شاركني</strong>، يُرجى ترك <a href=\"%s\" "
-"target=\"_blank\">تقييم إيجابي</a> لمساعدتي على التحسين. شكرًا لك!"
+"إذا أحببت إضافة <strong>ShareWave</strong>، فضلا اترك <a href=\"%s\" "
+"style=\"color: #F77F00; font-weight: 700;\" target=\"_blank\">تقييما "
+"إيجابيا</a> لمساعدتي على تطويرها. شكرا لك!"
 
-#: admin/class-admin.php:43 admin/class-admin.php:44
-#: admin/partials/admin-instructions-display.php:9
+#: admin/class-admin.php:43 admin/partials/admin-instructions-display.php:8
 msgid "Instructions"
 msgstr "التعليمات"
 
@@ -197,11 +211,23 @@ msgstr "التعليمات"
 msgid "Invalid nonce verification!"
 msgstr "التحقق من nonce غير صالح!"
 
-#: admin/partials/settings/general/general-settings.php:21
+#: admin/partials/admin-instructions-display.php:65
+msgid "Khattat - Arabic Fonts"
+msgstr "خطاط - خطوط عربية"
+
+#. Description of the plugin
+msgid ""
+"Lightweight social sharing buttons for WordPress. Beautiful, fast, and fully "
+"customizable - no external scripts, no trackers."
+msgstr ""
+"أزرار مشاركة اجتماعية خفيفة الوزن لـ WordPress. جميلة وسريعة وقابلة للتخصيص "
+"بالكامل - لا حاجة إلى برامج نصية خارجية أو أدوات تتبع."
+
+#: admin/partials/settings/general/general-settings.php:19
 msgid "Linkedin"
 msgstr "لينكدإن"
 
-#: admin/partials/settings/style/style-settings.php:46
+#: admin/partials/settings/style/style-settings.php:44
 msgid "Mobile View"
 msgstr "عرض الهاتف"
 
@@ -209,59 +235,75 @@ msgstr "عرض الهاتف"
 msgid "Mokhtar Bensaid"
 msgstr "مختار بن سعيد"
 
-#: admin/class-admin.php:193
+#: admin/class-admin.php:114
 msgid "more advanced settings of your share icons"
 msgstr "إعدادات أكثر تقدمًا لأيقونات المشاركة الخاصة بك"
 
-#: admin/partials/admin-instructions-display.php:41
+#: admin/partials/admin-instructions-display.php:56
+msgid "More Plugins by the Same Developer"
+msgstr "إضافات أخرى من نفس المطور"
+
+#: admin/partials/admin-instructions-display.php:40
 msgid "Need Help?"
 msgstr "تحتاج مساعدة؟"
 
-#: admin/partials/settings/style/style-settings.php:94
+#: admin/partials/settings/style/style-settings.php:92
 msgid "No Animation"
 msgstr "بدون حركة"
 
-#: admin/partials/settings/style/style-settings.php:54
+#: admin/partials/settings/style/style-settings.php:52
 msgid "Normal view"
 msgstr "العرض العادي"
 
-#: admin/partials/settings/style/style-settings.php:70
+#: admin/class-admin.php:274
+msgid ""
+"Note: \"After Content\" works on single posts and pages only. For site-wide "
+"display, choose Floating Right or Floating Left."
+msgstr ""
+"ملاحظة: يعمل خيار \"بعد المحتوى\" على المنشورات والصفحات الفردية فقط. لعرضه "
+"على مستوى الموقع بأكمله، اختر \"عائم إلى اليمين\" أو \"عائم إلى اليسار\"."
+
+#: admin/partials/settings/style/style-settings.php:68
 msgid "Original Color"
 msgstr "اللون الأصلي"
 
-#: admin/partials/settings/general/general-settings.php:22
+#: admin/partials/admin-instructions-display.php:61
+msgid "Phone Validator with Flags for WooCommerce"
+msgstr "أداة التحقق من صحة رقم الهاتف مع علامات لـ WooCommerce"
+
+#: admin/partials/settings/general/general-settings.php:20
 msgid "Pinterest"
 msgstr "بينترست"
 
-#: admin/partials/settings/general/general-settings.php:11
+#: admin/partials/settings/general/general-settings.php:9
 msgid "Platforms Enabled"
 msgstr "المنصات المفعلة"
 
-#: admin/partials/settings/advanced/advanced-settings.php:12
+#: admin/partials/settings/advanced/advanced-settings.php:10
 msgid "Platforms Order"
 msgstr "ترتيب المنصات"
 
-#: admin/partials/settings/style/style-settings.php:95
+#: admin/partials/settings/style/style-settings.php:93
 msgid "Pulse Animation"
 msgstr "حركة خفق"
 
-#: admin/partials/settings/style/style-settings.php:20
+#: admin/partials/settings/style/style-settings.php:18
 msgid "Radio Buttons"
 msgstr "أزرار دائرية"
 
-#: admin/partials/admin-instructions-display.php:57
+#: admin/partials/admin-instructions-display.php:80
 msgid "Rate my Plugin"
 msgstr "قم بتقييم الإضافة"
 
 #. %s is the a link
-#: admin/class-admin.php:255
+#: admin/class-admin.php:161
 #, php-format
 msgid "Read more how to fire  <a href=\"%s\" target=\"_blank\">Shortcode</a>."
 msgstr ""
 "اقرأ المزيد حول كيفية تشغيل <a href=\"%s\" target=\"_blank\">الرمز القصير</a>"
 "."
 
-#: admin/partials/admin-instructions-display.php:36
+#: admin/partials/admin-instructions-display.php:35
 msgid ""
 "Rearrange the order of the social media icons using a drag-and-drop "
 "interface. Additionally, you can add custom CSS to fine-tune the styles."
@@ -269,24 +311,27 @@ msgstr ""
 "أعد ترتيب أيقونات مواقع التواصل الاجتماعي باستخدام واجهة السحب والإفلات. كما "
 "يمكنك إضافة CSS مخصص لضبط الأنماط."
 
-#: admin/partials/settings/general/general-settings.php:25
+#: admin/partials/settings/general/general-settings.php:23
 msgid "Reddit"
 msgstr "ريديت"
 
-#: admin/partials/settings/style/style-settings.php:21
+#: admin/partials/settings/style/style-settings.php:19
 msgid "Rounded Buttons"
 msgstr "أزرار مستديرة"
+
+#: admin/partials/admin-instructions-display.php:73
+msgid "Saudi Currency"
+msgstr "عملة السعودية"
 
 #: admin/partials/admin-settings-display.php:58
 msgid "Save Settings"
 msgstr "حفظ الإعدادات"
 
-#: admin/class-admin.php:34 admin/class-admin.php:35
-#: admin/partials/admin-settings-display.php:26
+#: admin/class-admin.php:42 admin/partials/admin-settings-display.php:26
 msgid "Settings"
 msgstr "الإعدادات"
 
-#: admin/partials/admin-instructions-display.php:24
+#: admin/partials/admin-instructions-display.php:23
 msgid "Settings Overview"
 msgstr "نظرة عامة على الإعدادات"
 
@@ -294,21 +339,21 @@ msgstr "نظرة عامة على الإعدادات"
 msgid "Settings saved successfully."
 msgstr "تم حفظ الإعدادات بنجاح."
 
-#: admin/partials/settings/style/style-settings.php:96
+#: admin/partials/settings/style/style-settings.php:94
 msgid "Shake Animation"
 msgstr "حركة اهتزاز"
 
 #. Name of the plugin
-#: admin/class-admin.php:23 admin/class-admin.php:24
-msgid "Sharek Me"
-msgstr "شاركني"
+#: admin/class-admin.php:34 admin/class-admin.php:35
+msgid "ShareWave"
+msgstr "شير ويف"
 
-#: admin/partials/settings/style/style-settings.php:126
+#: admin/partials/settings/style/style-settings.php:124
 #| msgid "Show More Button After"
 msgid "Show \"More\" Button After"
 msgstr "أظهر زر \"المزيد\" بعد"
 
-#: admin/partials/admin-instructions-display.php:20
+#: admin/partials/admin-instructions-display.php:19
 msgid ""
 "Simply paste this shortcode in any post, page, or widget to display the "
 "sharing buttons."
@@ -316,31 +361,31 @@ msgstr ""
 "قم ببساطة بلصق هذا الرمز القصير في أي منشور أو صفحة أو عنصر واجهة مستخدم "
 "لعرض أزرار المشاركة."
 
-#: admin/partials/settings/style/style-settings.php:118
+#: admin/partials/settings/style/style-settings.php:116
 msgid "Space Between Buttons"
 msgstr "المسافة بين الأزرار"
 
-#: admin/partials/settings/style/style-settings.php:22
+#: admin/partials/settings/style/style-settings.php:20
 msgid "Square Buttons"
 msgstr "أزرار مربعة"
 
-#: admin/class-admin.php:142 admin/partials/admin-settings-display.php:35
+#: admin/class-admin.php:91 admin/partials/admin-settings-display.php:35
 msgid "Style Settings"
 msgstr "إعدادات النمط"
 
-#: admin/partials/settings/style/style-settings.php:98
+#: admin/partials/settings/style/style-settings.php:96
 msgid "Swing Animation"
 msgstr "حركة متأرجحة"
 
-#: admin/partials/settings/general/general-settings.php:24
+#: admin/partials/settings/general/general-settings.php:22
 msgid "Telegram"
 msgstr "تيليغرام"
 
-#: admin/partials/admin-instructions-display.php:25
+#: admin/partials/admin-instructions-display.php:24
 msgid "The plugin provides three main settings sections:"
 msgstr "يوجد في الإضافة ثلاثة أقسام رئيسية للإعدادات:"
 
-#: admin/partials/admin-instructions-display.php:29
+#: admin/partials/admin-instructions-display.php:28
 msgid ""
 "This section allows you to manage the visibility of sharing buttons. You can "
 "enable or disable specific platforms and choose the post types where the "
@@ -349,27 +394,33 @@ msgstr ""
 "يتيح لك هذا القسم إدارة ظهور أزرار المشاركة. يمكنك تفعيل أو تعطيل منصات "
 "محددة، واختيار أنواع المنشورات التي تظهر فيها الأزرار."
 
-#: admin/partials/settings/general/general-settings.php:20
+#: admin/partials/settings/general/general-settings.php:18
 msgid "Twitter (X)"
 msgstr "تويتر(إكس)"
 
-#: admin/partials/settings/general/general-settings.php:27
+#: admin/partials/admin-instructions-display.php:62
+msgid "Validates phone numbers with country flags on WooCommerce checkout."
+msgstr ""
+"يتحقق من صحة أرقام الهواتف التي تحتوي على أعلام الدول في صفحة الدفع في "
+"WooCommerce."
+
+#: admin/partials/settings/general/general-settings.php:25
 msgid "Viber"
 msgstr "فايبر"
 
-#: admin/partials/settings/general/general-settings.php:23
+#: admin/partials/settings/general/general-settings.php:21
 msgid "Whatsapp"
 msgstr "واتس أب"
 
-#: admin/partials/settings/style/style-settings.php:99
+#: admin/partials/settings/style/style-settings.php:97
 msgid "Wobble Animation"
 msgstr "حركة متذبذبة"
 
-#: admin/class-admin.php:248
+#: admin/class-admin.php:155
 msgid "Yes"
 msgstr "نعم"
 
-#: admin/partials/admin-instructions-display.php:30
+#: admin/partials/admin-instructions-display.php:29
 msgid ""
 "You can also use the shortcode, Note that you can use shortcode only or post "
 "type only not the both."
@@ -377,7 +428,7 @@ msgstr ""
 "يمكنك أيضًا استخدام الرمز القصير، لاحظ أنه يمكنك استخدام الرمز القصير فقط أو "
 "نوع المنشور فقط وليس كليهما."
 
-#: admin/partials/admin-instructions-display.php:13
+#: admin/partials/admin-instructions-display.php:12
 msgid ""
 "You can easily display the sharing buttons anywhere on your website using "
 "the following shortcode:"
@@ -385,15 +436,19 @@ msgstr ""
 "بإمكانك عرض أزرار المشاركة بسهولة في أي مكان على موقع الويب الخاص بك "
 "باستخدام الرمز القصير التالي:"
 
-#: admin/class-admin.php:350
+#: admin/class-admin.php:224
 msgid "You dont enabled any of social media platform form General Section"
 msgstr "لم تقم بتمكين أي من منصات الوسائط الاجتماعية من القسم العام"
 
 #. %s is the a link
 #: includes/functions.php:25
 #, php-format
+#| msgid ""
+#| "You have used: <strong>Sharek Me</strong> for over 7 days! If you love "
+#| "the plugin, please leave a <a href=\"%s\" target=\"_blank\">positive "
+#| "review</a> to help me improve. Thank you!"
 msgid ""
-"You have used: <strong>Sharek Me</strong> for over 7 days! If you love the "
+"You have used: <strong>ShareWave</strong> for over 7 days! If you love the "
 "plugin, please leave a <a href=\"%s\" target=\"_blank\">positive review</a> "
 "to help me improve. Thank you!"
 msgstr ""
@@ -401,6 +456,6 @@ msgstr ""
 "يُرجى ترك <a href=\"%s\" target=\"_blank\">تقييم إيجابي</a> لمساعدتي على "
 "التحسين. شكرًا لك!"
 
-#: admin/partials/settings/style/style-settings.php:101
+#: admin/partials/settings/style/style-settings.php:99
 msgid "Zoom Animation"
 msgstr "حركة التكبير"

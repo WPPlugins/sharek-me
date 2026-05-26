@@ -3,16 +3,16 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	die;
 }
-	$platforms = get_option( 'shrk_me_platforms_enabled', '' );
+	$platforms = get_option( 'sharewave_platforms_enabled', '' );
 if (is_array($platforms) && count($platforms) > 1 ) {
 	add_settings_field( 
-		'shrk-me-platforms-order', 
+		'shrk-wv-platforms-order', 
 		__( 'Platforms Order', 'sharek-me' ), 
-		array( $this, 'shrk_me_markup_platforms_order_callback' ), 
-		'shrk-me-advanced-settings-page', 
-		'shrk_me_advanced_section',
+		array( $this, 'sharewave_markup_platforms_order_callback' ), 
+		'shrk-wv-advanced-settings-page', 
+		'sharewave_advanced_section',
 		array(
-			'name' 	  => 'shrk_me_platforms_enabled',
+			'name' 	  => 'sharewave_platforms_enabled',
 			'options' => $platforms 
 		)
 	);	
@@ -20,10 +20,10 @@ if (is_array($platforms) && count($platforms) > 1 ) {
 
 
 add_settings_field( 
-	'shrk-me-custom-css', 
+	'shrk-wv-custom-css', 
 	__( 'Custom CSS', 'sharek-me' ), 
-	array( $this, 'shrk_me_markup_custom_css_field_callback' ), 
-	'shrk-me-advanced-settings-page', 
-	'shrk_me_advanced_section',
+	array( $this, 'sharewave_markup_custom_css_field_callback' ), 
+	'shrk-wv-advanced-settings-page', 
+	'sharewave_advanced_section',
 
 );

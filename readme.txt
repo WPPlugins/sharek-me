@@ -1,109 +1,128 @@
-=== Sharek Me ===
+=== ShareWave ===
 Contributors: mokhtarbsaid
-Tags: share posts, social media, shortcode, share
+Tags: share, social media, sharing buttons, social share, share posts
 Requires at least: 5.8
-Tested up to: 6.7
+Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 2.1.0
+Stable tag: 2.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Easy social media sharing for WordPress, with customizable buttons for platforms like Facebook, Twitter, and LinkedIn and more.
+Lightweight social sharing buttons for WordPress. Beautiful, fast, and fully customizable - no external scripts, no trackers.
 
 == Description ==
 
-Sharek Me – Social Media Sharing Plugin
+ShareWave adds elegant social sharing buttons to your WordPress posts and pages. Built with performance in mind, it uses pure SVG icons instead of heavy icon libraries, keeping your site fast and clean.
 
-* Sharek Me is a powerful WordPress plugin designed to enhance user engagement by allowing seamless social media sharing of your posts and pages. This plugin offers an easy-to-use, customizable interface for displaying sharing buttons across various social platforms: Facebook, Twitter(X), LinkedIn, Pinterest, WhatsApp, Telegram, Reddit, Facebook Messenger, Viber, Flipboard, and you can also copy the link.
+**Supported platforms:**
+Facebook, Twitter (X), LinkedIn, Pinterest, WhatsApp, Telegram, Reddit, Facebook Messenger, Viber, Flipboard, Email, Copy Link
 
-* With flexible settings, you can control which social networks are displayed, adjust button styles and placement, and choose from various design options to match your site’s branding. Whether you prefer simple, clean buttons or a dynamic sharing experience with animations, Sharek Me provides the tools to enhance your content’s reach.
+**Why ShareWave?**
 
-* Ideal for bloggers, marketers, and businesses looking to improve their social media presence, Sharek Me makes sharing content as easy as a click, all while keeping your site looking sleek and 
-
-* It offers shortcode [sharek_me] to the plugin, allowing users to place the sharing buttons anywhere on the website—inside posts, pages, widgets, or even custom templates.
+* **Lightweight** - Pure SVG icons with no external font libraries. Under 170KB total.
+* **Flexible placement** - After content, floating left, floating right, or mobile bottom bar.
+* **Full customization** - Choose button shape (round, rounded, square), colors, spacing, and animation effects.
+* **Drag & drop ordering** - Arrange platforms in any order from the Advanced Settings panel.
+* **Custom colors** - Use your brand color to override individual platform colors.
+* **Shortcode support** - Place buttons anywhere using `[sharewave]`.
+* **Privacy friendly** - No data collection, no external requests. Sharing links are constructed client-side.
+* **RTL ready** - Full support for Arabic and other right-to-left languages.
+* **Post type control** - Enable sharing on posts, pages, or any custom post type.
+* **10 built-in animations** - Make your buttons stand out with Pulse, Shake, Bounce, Swing, Wobble, Flip, Zoom, Heartbeat, or Fade In/Out animations — or keep them static with No Animation.
 
 = Translations =
+* English
 * Arabic
 
 == Installation ==
 
 1. Upload the `sharek-me` folder to the `/wp-content/plugins/` directory.
 2. Activate the plugin through the 'Plugins' menu in WordPress.
-3. Navigate to "Sharek Me" in the admin menu to configure settings.
+3. Navigate to **ShareWave** in the admin menu to configure settings.
 
 == External Services ==
 
-This plugin allows users to share posts and pages via various social media platforms. To achieve this functionality, the plugin constructs sharing URLs that redirect users to third-party services.
+ShareWave constructs sharing URLs that redirect users to third-party social platforms. The plugin does not collect, store, or transmit any user data. No direct connection is made to external services - sharing only happens when a user manually clicks a button.
 
-### Services Used:
-This plugin connects to the following external services:
+**Services used:**
 
-- **Facebook**: Used for sharing posts. [Privacy Policy](https://www.facebook.com/policy.php)
-- **X (Twitter)**: Used for tweeting shared content. [Privacy Policy](https://twitter.com/en/privacy)
-- **Pinterest**: Used for pinning shared content. [Privacy Policy](https://policy.pinterest.com/en/privacy-policy)
-- **LinkedIn**: Used for sharing posts on LinkedIn. [Privacy Policy](https://www.linkedin.com/legal/privacy-policy)
-- **WhatsApp**: Used for sharing via WhatsApp. [Privacy Policy](https://www.whatsapp.com/legal/privacy-policy)
-- **Telegram**: Used for sharing via Telegram. [Privacy Policy](https://telegram.org/privacy)
-- **Reddit**: Used for submitting shared content. [Privacy Policy](https://www.redditinc.com/policies/privacy-policy)
-- **Messenger**: Used for sharing via Facebook Messenger. [Privacy Policy](https://www.facebook.com/policy.php)
-- **Viber**: Used for forwarding shared content. [Privacy Policy](https://www.viber.com/terms/viber-privacy-policy/)
-- **Flipboard**: Used for sharing on Flipboard. [Privacy Policy](https://about.flipboard.com/privacy/)
-
-### Data Shared:
-- The plugin does **not** collect, store, or transmit any user data to external servers.
-- The plugin generates a **shareable link** that contains the post/page URL.
-- When users click a share button, they are redirected to the respective service, where they can decide to share the content.
-
-This plugin does not directly communicate with these external services. It simply constructs URLs that users manually click to share content.
-
-== Upgrade Notice ==
-
-= 1.0.0 =
-* This is the first release of Sharek Me. No upgrade instructions at this time.
-
-= 1.2.0 =
-* Some technical fixes
-
-= 2.0.0 =
-* Add new share button for copy url
-* Implement a bottom bar for mobile view.
-* Enable drag-and-drop functionality for platform ordering.
-* Introduce a shortcode to place the share button anywhere on the site.
-* Create a dedicated instructions page for better usability.
-* Add a custom icon to the admin menu for easy identification.
-* Apply various technical improvements and bug fixes.
-
-= 2.1.0 =
-* simple fixes
-
-== Screenshots ==
-1. General settings view screenshot-1.jpg
-2. Style settings view screenshot-2.jpg
-2. Style settings view screenshot-3.jpg
-3. Advanced settings view screenshot-4.jpg
-
-= Support = 
-For any issues or feature requests, please create topic in the [forum](https://wordpress.org/support/plugin/sharek-me/).  
+- **Facebook** - [Privacy Policy](https://www.facebook.com/policy.php)
+- **X (Twitter)** - [Privacy Policy](https://twitter.com/en/privacy)
+- **Pinterest** - [Privacy Policy](https://policy.pinterest.com/en/privacy-policy)
+- **LinkedIn** - [Privacy Policy](https://www.linkedin.com/legal/privacy-policy)
+- **WhatsApp** - [Privacy Policy](https://www.whatsapp.com/legal/privacy-policy)
+- **Telegram** - [Privacy Policy](https://telegram.org/privacy)
+- **Reddit** - [Privacy Policy](https://www.redditinc.com/policies/privacy-policy)
+- **Facebook Messenger** - [Privacy Policy](https://www.facebook.com/policy.php)
+- **Viber** - [Privacy Policy](https://www.viber.com/terms/viber-privacy-policy/)
+- **Flipboard** - [Privacy Policy](https://about.flipboard.com/privacy/)
 
 == Frequently Asked Questions ==
-= What is Sharek Me? =
-Sharek Me is a WordPress plugin that adds social media sharing buttons to your posts and pages.
+
+= What is ShareWave? =
+ShareWave is a WordPress plugin that adds fast, customizable social media sharing buttons to your posts and pages.
 
 = Which social platforms are supported? =
-It supports Facebook, Twitter(X), LinkedIn, Pinterest, WhatsApp, Telegram, Reddit, Facebook Messenger, Viber, Flipboard, Copy link
+Facebook, Twitter (X), LinkedIn, Pinterest, WhatsApp, Telegram, Reddit, Facebook Messenger, Viber, Flipboard, Email, and Copy Link.
+
+= Does ShareWave slow down my site? =
+No. ShareWave uses lightweight SVG icons with no external font libraries or tracking scripts. It is one of the most performance-friendly sharing plugins available.
 
 = Can I customize the button design? =
-Yes, you can customize the design, colors, animations, order, and placement of the buttons.
+Yes. You can control button shape, color, spacing, animation, placement, and platform order.
 
-= How do I enable or disable platforms? =
-You can enable or disable platforms through the plugin’s "General Settings" page.
+= Can I use my brand color for the buttons? =
+Yes. The Style Settings panel includes a custom color option that overrides all platform colors with a single brand color.
 
-= Can I use it with any WordPress theme? =
-Yes, it works with any WordPress theme.
+= How do I place buttons inside a specific area? =
+Enable the shortcode option in General Settings and use `[sharewave]` anywhere on your site.
 
-= Does it slow down my site? =
-No, Sharek Me is lightweight and optimized for performance.
+= Does it work with any WordPress theme? =
+Yes, ShareWave works with any theme and supports RTL layouts.
 
-= Is there a free version? =
-Yes, Sharek Me is fully free with all features.
+= Is it free? =
+Yes, ShareWave is completely free with all features included.
 
+= Support & Bug Reports =
+For support or to report an issue, you can reach me through the [contact page](https://mokhtarbensaid.com/contact/) or create a topic in the [support forum](https://wordpress.org/support/plugin/sharek-me/).
+
+== Screenshots ==
+
+1. General settings - enable or disable platforms.
+2. Style settings - button shapes and color options.
+3. Style settings - placement and animation options.
+4. Advanced settings - drag and drop platform ordering.
+5. How to display the buttons in the interface.
+
+== Changelog ==
+= 1.0.0 =
+* Initial release.
+
+= 1.2.0 =
+* Technical fixes.
+
+= 2.1.0 =
+* Minor fixes and improvements.
+
+= 2.0.0 =
+* Added Copy Link sharing button.
+* Implemented mobile bottom bar view.
+* Added drag-and-drop platform ordering.
+* Introduced `[sharewave]` shortcode support.
+* Added dedicated Instructions page.
+* Applied various technical improvements.
+
+= 2.2.0 =
+* Rebranded from "Sharek Me" to "ShareWave" for a fresher identity. The plugin slug remains unchanged (sharek-me) to preserve existing installations.
+* Replaced FontAwesome with pure SVG icons - major performance improvement (plugin size reduced from 2.1MB to 168KB).
+* Updated admin panel colors to match ShareWave brand identity.
+* Improved admin UI consistency across General, Style, and Advanced settings.
+* Fixed sharing buttons not displaying on archive pages, blog page, and shop page when using Floating Right or Floating Left placement.
+* Fixed custom color CSS output (removed incorrect esc_html on inline styles).
+* Fixed CodeMirror loading on non-plugin admin pages.
+* Fixed review notice link pointing to wrong plugin slug.
+* Updated tested up to WordPress 7.0.
+
+== Upgrade Notice ==
+= 2.2.0 =
+Major update: FontAwesome replaced with SVG icons. Plugin size reduced by 92%. Recommended for all users.

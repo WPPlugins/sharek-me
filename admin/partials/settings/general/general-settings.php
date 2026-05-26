@@ -5,14 +5,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 add_settings_field( 
-	'shrk-me-platforms', 
+	'shrk-wv-platforms', 
 	__( 'Platforms Enabled', 'sharek-me' ), 
-	array( $this, 'shrk_me_markup_platforms_fields_callback' ), 
-	'shrk-me-general-settings-page', 
-	'shrk_me_general_section',
+	array( $this, 'sharewave_markup_platforms_fields_callback' ), 
+	'shrk-wv-general-settings-page', 
+	'sharewave_general_section',
 	array(
-		'name' 		=> 'shrk_me_platforms_enabled',
-		'value' 	=> get_option( 'shrk_me_platforms_enabled' ),
+		'name' 		=> 'sharewave_platforms_enabled',
+		'value' 	=> get_option( 'sharewave_platforms_enabled' ),
 		'options' 	=> array(
 			'facebook-f'		 => __( 'Facebook', 'sharek-me' ),
 			'x-twitter'			 => __( 'Twitter (X)', 'sharek-me' ),
@@ -31,26 +31,26 @@ add_settings_field(
 );
 
 add_settings_field( 
-	'shrk-me-shortcode', 
+	'shrk-wv-shortcode', 
 	__( 'Enable Shortcode?', 'sharek-me' ), 
-	array( $this, 'shrk_me_markup_shortcode_field_callback' ), 
-	'shrk-me-general-settings-page', 
-	'shrk_me_general_section',
+	array( $this, 'sharewave_markup_shortcode_field_callback' ), 
+	'shrk-wv-general-settings-page', 
+	'sharewave_general_section',
 	array(
-		'name' 	=> 'shrk_me_shortcode',
-		'value' => get_option( 'shrk_me_shortcode' ),
+		'name' 	=> 'sharewave_shortcode',
+		'value' => get_option( 'sharewave_shortcode' ),
 	)
 );
 
 add_settings_field( 
-	'shrk-me-posttypes', 
+	'shrk-wv-posttypes', 
 	__( 'Enable in Post Types', 'sharek-me' ), 
-	array( $this, 'shrk_me_markup_posttypes_fields_callback' ), 
-	'shrk-me-general-settings-page', 
-	'shrk_me_general_section',
+	array( $this, 'sharewave_markup_posttypes_fields_callback' ), 
+	'shrk-wv-general-settings-page', 
+	'sharewave_general_section',
 	array(
-		'name' 	=> 'shrk_me_posttype',
-		'value' => get_option( 'shrk_me_posttype' ),
+		'name' 	=> 'sharewave_posttype',
+		'value' => get_option( 'sharewave_posttype' ),
 	)
 );
 
