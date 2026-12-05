@@ -19,3 +19,6 @@ delete_option( 'sharewave_show_more_button_after' );
 
 
 delete_option( 'sharewave_custom_css' );
+delete_option( 'sharewave_shortcode' );
+delete_option( 'sharewave_mobile_view' );
+delete_option( 'sharewave_legacy_options_migrated' );

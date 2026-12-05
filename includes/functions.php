@@ -35,3 +35,29 @@ function sharewave_review_notice() {
     update_option('sharewave_last_notice_time', time());
 }
 add_action('admin_notices', 'sharewave_review_notice');
+
+/**
+ * Recover settings from Sharek Me without overriding existing ShareWave values.
+ * This runs on normal requests as plugin upgrades do not run activation hooks.
+ */
+function sharewave_migrate_legacy_options() {
+    if ('1' === get_option('sharewave_legacy_options_migrated')) {
+        return;
+    }
+
+    $keys = [
+        'activation_time', 'last_notice_time', 'platforms_enabled', 'posttype',
+        'shortcode', 'button_design', 'button_placement', 'button_color',
+        'button_custom_color', 'button_animation', 'space_between_buttons',
+        'show_more_button_after', 'mobile_view', 'custom_css',
+    ];
+
+    foreach ($keys as $key) {
+        $legacy = get_option('shrk_me_' . $key, null);
+        // Preserve explicitly saved values, including an empty string or array.
+        if (null !== $legacy && null === get_option('sharewave_' . $key, null)) {
+            add_option('sharewave_' . $key, $legacy);
+        }
+    }
+    update_option('sharewave_legacy_options_migrated', '1');
+}

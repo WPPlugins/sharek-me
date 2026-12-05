@@ -422,3 +422,15 @@ msgstr ""
 #: admin/partials/settings/style/style-settings.php:99
 msgid "Zoom Animation"
 msgstr ""
+
+msgid "More sharing options"
+msgstr ""
+
+msgid "Link copied"
+msgstr ""
+
+msgid "Could not copy the link"
+msgstr ""
+
+msgid "Email"
+msgstr ""

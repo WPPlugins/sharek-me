@@ -2,9 +2,9 @@
 Contributors: mokhtarbsaid
 Tags: share, social media, sharing buttons, social share, share posts
 Requires at least: 5.8
-Tested up to: 7.0
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.2.0
+Stable tag: 2.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -24,8 +24,8 @@ Facebook, Twitter (X), LinkedIn, Pinterest, WhatsApp, Telegram, Reddit, Facebook
 * **Full customization** - Choose button shape (round, rounded, square), colors, spacing, and animation effects.
 * **Drag & drop ordering** - Arrange platforms in any order from the Advanced Settings panel.
 * **Custom colors** - Use your brand color to override individual platform colors.
-* **Shortcode support** - Place buttons anywhere using `[sharewave]`.
-* **Privacy friendly** - No data collection, no external requests. Sharing links are constructed client-side.
+* **Shortcode support** - Place buttons anywhere using `[sharewave]` (or the legacy `[sharek_me]`).
+* **Privacy friendly** - No data collection, no external requests. Sharing links are generated locally by WordPress.
 * **RTL ready** - Full support for Arabic and other right-to-left languages.
 * **Post type control** - Enable sharing on posts, pages, or any custom post type.
 * **10 built-in animations** - Make your buttons stand out with Pulse, Shake, Bounce, Swing, Wobble, Flip, Zoom, Heartbeat, or Fade In/Out animations — or keep them static with No Animation.
@@ -95,6 +95,11 @@ For support or to report an issue, you can reach me through the [contact page](h
 5. How to display the buttons in the interface.
 
 == Changelog ==
+= 2.2.1 =
+* Restore legacy Sharek Me settings without replacing existing ShareWave settings.
+* Render [sharewave] and the legacy [sharek_me] shortcode in place. Each group has its own keyboard-accessible expansion and copy-link buttons.
+* Share the current page instead of the first post in floating mode, and restore Viber sharing links.
+
 = 1.0.0 =
 * Initial release.
 
@@ -124,5 +129,9 @@ For support or to report an issue, you can reach me through the [contact page](h
 * Updated tested up to WordPress 7.0.
 
 == Upgrade Notice ==
+= 2.2.1 =
+Restores old Sharek Me shortcodes and settings, and fixes shortcode placement, sharing links, and button accessibility.
+
+
 = 2.2.0 =
 Major update: FontAwesome replaced with SVG icons. Plugin size reduced by 92%. Recommended for all users.

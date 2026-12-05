@@ -3,7 +3,7 @@
  * Plugin Name: ShareWave
  * Plugin URI:  https://wordpress.org/plugins/sharek-me/
  * Description: Lightweight social sharing buttons for WordPress. Beautiful, fast, and fully customizable - no external scripts, no trackers.
- * Version:     2.2.0
+ * Version:     2.2.1
  * Author:      Mokhtar Bensaid
  * Author URI:  https://mokhtarbensaid.com
  * License:     GPL-2.0+
@@ -15,7 +15,7 @@
 defined('ABSPATH') || exit;
 
 // Definition of plugin constants.
-define('SHRWAVE_VERSION', '2.2.0');
+define('SHRWAVE_VERSION', '2.2.1');
 define('SHRWAVE_PATH', plugin_dir_path(__FILE__));
 define('SHRWAVE_URL', plugin_dir_url(__FILE__));
 
@@ -39,7 +39,8 @@ add_action('plugins_loaded', 'sharewave_load_textdomain');
 
 // Run the plugin
 function sharewave_run_plugin() {
+    sharewave_migrate_legacy_options();
     $plugin = new ShareWave_Main();
     $plugin->sharewave_run();
 }
-sharewave_run_plugin();
+add_action('plugins_loaded', 'sharewave_run_plugin');

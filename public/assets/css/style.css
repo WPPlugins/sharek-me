@@ -30,7 +30,7 @@
     padding: 0;
     margin: 0;
 }
-.shr_wv-buttons .icons .icon a{
+.shr_wv-buttons .icons .icon :is(a, .sharewave-copy){
     display: flex;
     align-items: center;
     justify-content: center;
@@ -39,18 +39,18 @@
     background-color: #4caf50;
     text-decoration: none;
 }
-.shr_wv-buttons .icons .icon a svg{
+.shr_wv-buttons .icons .icon :is(a, .sharewave-copy) svg{
     width: 22px;
     height: 22px;
     fill: #fff;
 }
-.shr_wv-buttons.radio-button .icons .icon a{
+.shr_wv-buttons.radio-button .icons .icon :is(a, .sharewave-copy){
     border-radius: 50%;
 }
-.shr_wv-buttons.rounded-button .icons .icon a{
+.shr_wv-buttons.rounded-button .icons .icon :is(a, .sharewave-copy){
     border-radius: 5px;
 }
-.shr_wv-buttons.square-button .icons .icon a{
+.shr_wv-buttons.square-button .icons .icon :is(a, .sharewave-copy){
     border-radius: 0;
 }
 
@@ -88,10 +88,10 @@
 .shr_wv-buttons .icons .icon.platform-flipboard a{
     background-color: #e12828;
 }
-.shr_wv-buttons .icons .icon.platform-clone a{
+.shr_wv-buttons .icons .icon.platform-clone .sharewave-copy{
     background-color: #720eec;
 }
-.shr_wv-buttons .icons .icon.platform-clone a svg{
+.shr_wv-buttons .icons .icon.platform-clone .sharewave-copy svg{
     width: 18px;
     height: 18px;
 }
@@ -106,6 +106,8 @@
     height: 40px;
     background-color: #888;
     list-style: none;
+    border: 0;
+    padding: 0;
 }
 .shr_wv-buttons.radio-button .more-button.icon{
     border-radius: 50%;
@@ -144,7 +146,7 @@
 }
 
 /* hover */
-.shr_wv-buttons .icons .icon a:hover{
+.shr_wv-buttons .icons .icon :is(a, .sharewave-copy):hover{
     box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
     transition: box-shadow 0.3s ease-in-out;
 }
@@ -287,8 +289,9 @@
     .shr_wv-buttons.bottom-bar .more-icons.show .icon{
         flex: 1;
     }
-    .shr_wv-buttons.bottom-bar .icons .icon a,
-    .shr_wv-buttons.bottom-bar .more-icons.show .icon a{
+    .shr_wv-buttons.bottom-bar .sharewave-more-control .more-button,
+    .shr_wv-buttons.bottom-bar .icons .icon :is(a, .sharewave-copy),
+    .shr_wv-buttons.bottom-bar .more-icons.show .icon :is(a, .sharewave-copy){
         width: 100% !important;
         border-radius: 0 !important;
         -webkit-border-radius: 0 !important;
@@ -296,4 +299,27 @@
         -ms-border-radius: 0 !important;
         -o-border-radius: 0 !important;
     }
+}
+.shr_wv-buttons .sharewave-copy {
+    border: 0;
+    cursor: pointer;
+    padding: 0;
+}
+.shr_wv-buttons .icon > :is(a, button):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+.shr_wv-buttons .sharewave-copy.is-copied svg { fill: #b9ffb9; }
+.shr_wv-buttons .sharewave-more-group[hidden] { display: none !important; }
+.shr_wv-buttons .sharewave-status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    clip-path: inset(50%);
+    overflow: hidden;
+    white-space: nowrap;
+}
+@media (prefers-reduced-motion: reduce) {
+    .shr_wv-buttons .icons .icon { animation: none; }
 }

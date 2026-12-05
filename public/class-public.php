@@ -13,7 +13,7 @@ class ShareWave_Public {
         'facebook-messenger' => 'https://m.me/?link=',
         'viber'              => 'viber://forward?text=',
         'flipboard'          => 'https://share.flipboard.com/bookmarklet/popout?url=',
-        'clone'              => 'javascript:void(0)',
+        'clone'              => '',
     ];
 
     public $icons_svg = [
@@ -31,166 +31,179 @@ class ShareWave_Public {
         'clone'              => '<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16 1H4C2.9 1 2 1.9 2 3v14h2V3h12V1zm3 4H8C6.9 5 6 5.9 6 7v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>',
     ];
 
-    public $platform_count = 0;
-    public $visible_platforms = [];
-    public $hidden_platforms = [];
 
     public function sharewave_init() {
-
         add_action('wp_enqueue_scripts', [$this, 'sharewave_enqueue_scripts']);
 
-        if ( get_option('sharewave_shortcode') == 'on' ) {
+        if ('on' === get_option('sharewave_shortcode')) {
             add_shortcode('sharewave', [$this, 'sharewave_shortcode']);
+            add_shortcode('sharek_me', [$this, 'sharewave_shortcode']);
+            return;
+        }
+
+        if ('after-content' === get_option('sharewave_button_placement', 'after-content')) {
+            add_filter('the_content', [$this, 'sharewave_show_sharing_buttons']);
         } else {
-            $placement = get_option('sharewave_button_placement', 'after-content');
-            if ( $placement === 'after-content' ) {
-                add_filter('the_content', [$this, 'sharewave_show_sharing_buttons']);
-            } else {
-                add_action('wp_footer', [$this, 'sharewave_render_floating_buttons']);
-            }
+            add_action('wp_footer', [$this, 'sharewave_render_floating_buttons']);
         }
     }
 
     public function sharewave_enqueue_scripts() {
+        wp_enqueue_style('shrk-wv-style', SHRWAVE_URL . 'public/assets/css/style.css', [], SHRWAVE_VERSION);
+        wp_enqueue_script('shrk-wv-script', SHRWAVE_URL . 'public/assets/js/script.js', [], SHRWAVE_VERSION, true);
 
-        wp_enqueue_style(
-            'shrk-wv-style',
-            SHRWAVE_URL . 'public/assets/css/style.css',
-            [],
-            SHRWAVE_VERSION
-        );
-
-        wp_enqueue_script(
-            'shrk-wv-script',
-            SHRWAVE_URL . 'public/assets/js/script.js',
-            ['jquery'],
-            SHRWAVE_VERSION,
-            true
-        );
-
-        $space_between = esc_html(get_option('sharewave_space_between_buttons')) ?? '';
-        $custom_color  = esc_html(get_option('sharewave_button_color'));
-        $custom_color  = ($custom_color === 'color-custom') ? get_option('sharewave_button_custom_color') : '';
-        $custom_color  = sanitize_hex_color($custom_color);
-        $custom_css    = esc_html(get_option('sharewave_custom_css'));
-
-        $custom_styles = "
-            .shr_wv-buttons .icons .icon a{
-                background-color: {$custom_color} !important;
-            }
-            .shr_wv-buttons .icons,
-            .shr_wv-buttons .more-icons{
-                row-gap: {$space_between}px !important;
-                column-gap: {$space_between}px !important;
-            }
-            {$custom_css}
-        ";
+        $spacing = absint(get_option('sharewave_space_between_buttons', 5));
+        $color   = 'color-custom' === get_option('sharewave_button_color')
+            ? sanitize_hex_color(get_option('sharewave_button_custom_color'))
+            : '';
+        $controls = '.shr_wv-buttons .icons .icon a, .shr_wv-buttons .icons .icon .sharewave-copy';
+        $custom_styles = ".shr_wv-buttons .icons, .shr_wv-buttons .more-icons { gap: {$spacing}px !important; }";
+        if ($color) {
+            $custom_styles .= "$controls { background-color: {$color} !important; }";
+        }
+        $custom_styles .= "\n" . esc_html(get_option('sharewave_custom_css'));
         wp_add_inline_style('shrk-wv-style', $custom_styles);
+
+        wp_localize_script('shrk-wv-script', 'sharewaveLabels', [
+            'copied' => __('Link copied', 'sharek-me'),
+            'copyFailed' => __('Could not copy the link', 'sharek-me'),
+        ]);
+    }
+
+    private function get_platform_names() {
+        return [
+            'facebook-f' => __('Facebook', 'sharek-me'),
+            'x-twitter' => __('Twitter (X)', 'sharek-me'),
+            'pinterest' => __('Pinterest', 'sharek-me'),
+            'linkedin-in' => __('Linkedin', 'sharek-me'),
+            'whatsapp' => __('Whatsapp', 'sharek-me'),
+            'telegram' => __('Telegram', 'sharek-me'),
+            'envelope' => __('Email', 'sharek-me'),
+            'reddit' => __('Reddit', 'sharek-me'),
+            'facebook-messenger' => __('Facebook Messenger', 'sharek-me'),
+            'viber' => __('Viber', 'sharek-me'),
+            'flipboard' => __('Flipboard', 'sharek-me'),
+            'clone' => __('Copy Link', 'sharek-me'),
+        ];
     }
 
     /**
-     * Get SVG icon for a platform.
+     * Render one named control. Only the Viber control may use its app scheme.
      */
-    private function get_icon( $platform_key ) {
-        return isset($this->icons_svg[$platform_key]) ? $this->icons_svg[$platform_key] : '';
+    private function build_li($key, $target, $page_url, $name) {
+        $icon = '<span aria-hidden="true">' . $this->icons_svg[$key] . '</span>';
+        $li = '<li class="icon ' . esc_attr(get_option('sharewave_button_animation')) . ' platform-' . esc_attr($key) . '">';
+        $label = esc_attr($name);
+
+        if ('clone' === $key) {
+            return $li . '<button type="button" class="sharewave-copy" aria-label="' . $label . '" data-url="' .
+                esc_url($page_url) . '">' . $icon . '</button></li>';
+        }
+
+        $protocols = 'viber' === $key ? ['viber'] : ['https', 'mailto'];
+        $raw_url = 'envelope' === $key
+            ? $target . rawurlencode(get_bloginfo('name')) . '&body=' . rawurlencode($page_url)
+            : $target . rawurlencode($page_url);
+        $new_tab = in_array($key, ['viber', 'envelope'], true) ? '' : ' target="_blank" rel="noopener noreferrer"';
+
+        return $li . '<a aria-label="' . $label . '" href="' . esc_url($raw_url, $protocols) .
+            '"' . $new_tab . '>' . $icon . '</a></li>';
     }
 
-    /**
-     * Build ordered platforms list.
-     */
-    private function get_ordered_platforms( $platforms_enabled ) {
-        $ordered = [];
-        $filtered = array_intersect_key($this->platforms, array_flip($platforms_enabled));
-        foreach ($platforms_enabled as $key) {
-            if (isset($filtered[$key])) {
-                $ordered[$key] = $filtered[$key];
+    private function build_buttons_html($page_url, $placement, $mobile_view) {
+        $platforms = get_option('sharewave_platforms_enabled');
+        if (!$page_url || !is_array($platforms) || !$platforms) {
+            return '';
+        }
+
+        $names = $this->get_platform_names();
+        $buttons = [];
+        foreach ($platforms as $key) {
+            if (is_string($key) && isset($this->platforms[$key]) && !isset($buttons[$key])) {
+                $buttons[$key] = $this->build_li($key, $this->platforms[$key], $page_url, $names[$key]);
             }
         }
-        return $ordered;
-    }
-
-    /**
-     * Build HTML for a single platform li.
-     */
-    private function build_li( $platform_key, $platform_value, $post_url ) {
-        $icon = $this->get_icon($platform_key);
-        $href = ($platform_key != 'clone')
-            ? esc_url($platform_value) . $post_url
-            : 'javascript:void(0)" data-url="' . esc_url($post_url);
-        return '<li class="icon ' . esc_attr(get_option('sharewave_button_animation')) . ' platform-' . esc_attr($platform_key) . '">'
-            . '<a target="_blank" id="sharewave_button_' . esc_attr($platform_key) . '" href="' . $href . '">' . $icon . '</a>'
-            . '</li>';
-    }
-
-    /**
-     * Build full buttons HTML.
-     */
-    private function build_buttons_html( $post_url ) {
-        $platforms_enabled = get_option('sharewave_platforms_enabled');
-        if ( empty($platforms_enabled) ) return '';
-
-        $this->platform_count    = 0;
-        $this->visible_platforms = [];
-        $this->hidden_platforms  = [];
-
-        $ordered_platforms = $this->get_ordered_platforms($platforms_enabled);
-        $show_more_after   = (int) get_option('sharewave_show_more_button_after', 5);
-
-        foreach ($ordered_platforms as $platform_key => $platform_value) {
-            $this->platform_count++;
-            $li = $this->build_li($platform_key, $platform_value, $post_url);
-            if ($this->platform_count <= $show_more_after) {
-                $this->visible_platforms[] = $li;
-            } else {
-                $this->hidden_platforms[] = $li;
-            }
+        if (!$buttons) {
+            return '';
         }
 
-        $html  = '<div class="shr_wv-buttons ' . get_option('sharewave_button_design', 'radio-button') . ' ' . get_option('sharewave_button_placement', 'after-content') . ' ' . get_option('sharewave_mobile_view', 'normal-view') . '">';
-        $html .= '<ul class="icons">';
-        $html .= implode('', $this->visible_platforms);
+        $show_more_after = absint(get_option('sharewave_show_more_button_after', 5));
+        $visible = array_slice($buttons, 0, $show_more_after);
+        $hidden = array_slice($buttons, $show_more_after);
+        $classes = get_option('sharewave_button_design', 'radio-button') . ' ' . $placement . ' ' . $mobile_view;
+        $html = '<div class="shr_wv-buttons ' . esc_attr($classes) . '"><ul class="icons">';
+        $html .= implode('', $visible);
 
-        if (!empty($this->hidden_platforms)) {
-            $html .= '<li class="more-button icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 11h-6V5h-2v6H5v2h6v6h2v-6h6z"/></svg></li>';
+        if ($hidden) {
+            $panel = wp_unique_id('sharewave-more-');
+            $html .= '<li class="icon sharewave-more-control"><button type="button" class="more-button icon" aria-expanded="false" aria-controls="' .
+                esc_attr($panel) . '" aria-label="' . esc_attr__('More sharing options', 'sharek-me') . '">' .
+                '<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M19 11h-6V5h-2v6H5v2h6v6h2v-6h6z"/></svg></button></li>';
+            $html .= '<li class="sharewave-more-group" hidden><ul class="more-icons" id="' . esc_attr($panel) . '">' .
+                implode('', $hidden) . '</ul></li>';
         }
 
-        $html .= '<ul class="more-icons">';
-        $html .= implode('', $this->hidden_platforms);
-        $html .= '</ul>';
-        $html .= '</ul>';
-        $html .= '</div>';
-
-        return $html;
+        return $html . '</ul><span class="sharewave-status" role="status"></span></div>';
     }
 
     /**
-     * Show buttons after content (single posts/pages only).
+     * Use the queried view instead of the global post, which may be a loop item.
      */
-    public function sharewave_show_sharing_buttons( $content ) {
+    private function get_page_url() {
+        if (is_404() || is_feed()) {
+            return '';
+        }
+        if (is_singular()) {
+            return wp_get_canonical_url(get_queried_object_id());
+        }
+
+        if (is_front_page()) {
+            $url = home_url('/');
+        } elseif (is_home()) {
+            $url = get_permalink(get_option('page_for_posts'));
+        } elseif (is_search()) {
+            $url = get_search_link();
+        } elseif (is_category() || is_tag() || is_tax()) {
+            $url = get_term_link(get_queried_object());
+        } elseif (is_post_type_archive()) {
+            $post_type = get_query_var('post_type');
+            $url = get_post_type_archive_link(is_array($post_type) ? reset($post_type) : $post_type);
+        } elseif (is_author()) {
+            $url = get_author_posts_url(get_queried_object_id());
+        } elseif (is_day()) {
+            $url = get_day_link(get_query_var('year'), get_query_var('monthnum'), get_query_var('day'));
+        } elseif (is_month()) {
+            $url = get_month_link(get_query_var('year'), get_query_var('monthnum'));
+        } elseif (is_year()) {
+            $url = get_year_link(get_query_var('year'));
+        } else {
+            $url = home_url('/');
+        }
+
+        if (is_wp_error($url) || !$url) {
+            return '';
+        }
+
+        $page = max(1, (int) get_query_var('paged'));
+        return $page > 1 ? get_pagenum_link($page, false) : $url;
+    }
+
+    public function sharewave_show_sharing_buttons($content) {
         $post_types = get_option('sharewave_posttype');
-        $current_type = get_post_type();
-
-        if ( !is_array($post_types) || !in_array($current_type, $post_types) ) {
+        if (!is_singular() || !in_the_loop() || !is_main_query() ||
+            !is_array($post_types) || !in_array(get_post_type(), $post_types, true)) {
             return $content;
         }
 
-        $post_url = esc_url(get_permalink(get_the_ID()));
-        return $content . $this->build_buttons_html($post_url);
+        return $content . $this->build_buttons_html($this->get_page_url(), 'after-content', get_option('sharewave_mobile_view', 'normal-view'));
     }
 
-    /**
-     * Render floating buttons via wp_footer (all pages).
-     */
     public function sharewave_render_floating_buttons() {
-        $post_url = esc_url(get_permalink(get_the_ID()));
-        echo $this->build_buttons_html($post_url);
+        // Markup is generated exclusively by build_buttons_html().
+        echo $this->build_buttons_html($this->get_page_url(), get_option('sharewave_button_placement'), get_option('sharewave_mobile_view', 'normal-view')); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
     }
 
-    /**
-     * Shortcode handler.
-     */
     public function sharewave_shortcode() {
-        $post_url = esc_url(get_permalink(get_the_ID()));
-        echo $this->build_buttons_html($post_url);
+        return $this->build_buttons_html($this->get_page_url(), 'after-content', 'normal-view');
     }
 }
